@@ -51,7 +51,7 @@ Leave the input files alone. Keep reservations and messages untouched.
 
 ## 5. Limits and safety
 
-**What to watch for** · A calendar can show a booking in your home time zone, and a saved pin can show regular Monday hours on a public holiday. Keep the booking’s original local time visible and flag holiday hours for a manual check. The sample uses a fictional ticket and sample hours. Check the venue’s current status before visiting. [National Tile Museum visitor information](https://www.museusemonumentos.pt/en/museus-e-monumentos/museu-nacional-do-azulejo)
+**What to watch for** | A calendar can show a booking in your home time zone, and a saved pin can show regular Monday hours on a public holiday. Keep the booking’s original local time visible and flag holiday hours for a manual check. The sample uses a fictional ticket and sample hours. Check the venue’s current status before visiting. [National Tile Museum visitor information](https://www.museusemonumentos.pt/en/museus-e-monumentos/museu-nacional-do-azulejo)
 
 Use redacted copies in the workspace. The itinerary opens offline. To undo it, delete `output/lisbon-itinerary.html`.
 

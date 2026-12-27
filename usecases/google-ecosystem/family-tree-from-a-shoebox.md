@@ -1,8 +1,8 @@
 # Family tree from a shoebox of scans and emails
 
-> Drop messy family letters, photo captions, and Drive/Gmail notes into one folder and get a clickable family tree where every link cites its source — and date conflicts stay visible.
+> Drop messy family letters, photo captions, and Drive/Gmail notes into one folder and get a clickable family tree where every link cites its source, and date conflicts stay visible.
 
-**Surface:** App, CLI · **Fixture verified:** 2026-12-27, macOS *(sample archive verified locally; preview rendered from generated HTML)*
+**Surface:** App, CLI | **Fixture verified:** 2026-12-27, macOS *(sample archive verified locally; preview rendered from generated HTML)*
 
 ## 1. Result
 
@@ -45,7 +45,7 @@ Output: ./output/family-tree.html
 Rules:
 - Read every .txt file in the folder. Never invent a person, date, or relationship not stated in the files.
 - Every person and every relationship edge MUST cite the exact filename and verbatim quote that proves it.
-- When two documents disagree on a date or fact, NEVER pick a winner silently — display a visible red conflict badge and show both source quotes side by side.
+- When two documents disagree on a date or fact, NEVER pick a winner silently, display a visible red conflict badge and show both source quotes side by side.
 - Watch out for relatives who share the same first name across generations; keep them as distinct nodes with birth years or parent links.
 - Design the HTML like a warm paper archive (parchment background, serif headings, clickable side drawer for source quotes), not a dark dashboard.
 
@@ -62,7 +62,7 @@ Print a summary of files read, total people, every flagged conflict, and confirm
 ## 5. Limits and safety
 
 - **What to watch for:** Without an explicit "watch out for shared first names" rule, models can merge Uncle Mykola (in Canada) with Hanna's son Mykola (born 1958), or silently pick `1932` from the passport and drop Aunt Olena's `1931` letter. Keeping both guards in the prompt prevents both mistakes.
-- Real family archives contain living relatives' birth dates and addresses — keep the generated HTML private and never commit real personal scans to public GitHub repos.
+- Real family archives contain living relatives' birth dates and addresses, keep the generated HTML private and never commit real personal scans to public GitHub repos.
 - Undo is trivial: delete `./output/family-tree.html`.
 
 ## 6. Make it yours

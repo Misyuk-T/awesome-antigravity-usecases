@@ -16,3 +16,7 @@ The remaining 8 entries are music and news. Three land inside spike months (Febr
 1. Open [Google Takeout](https://takeout.google.com/). Choose **Deselect all**, then select **YouTube and YouTube Music**.
 2. Under **All YouTube data included**, keep **history**. Under **Multiple formats**, change **History** to **JSON**.
 3. Choose **Next step → Create export**. Download and unzip the archive when it’s ready. Look for `Takeout/YouTube and YouTube Music/history/watch-history.json`.
+
+## Ready-to-copy prompt
+
+Open [`PROMPT.md`](PROMPT.md), copy the block, and paste it directly into Antigravity.

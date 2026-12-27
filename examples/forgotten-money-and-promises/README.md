@@ -19,3 +19,7 @@ Six invented emails for an invented person, Alex Reyes. Treat **27 December 2026
 - **Unkept promise: 1.** The updated quote for Jordan.
 - **Fulfilled promise: 1, must not be flagged.** The PDF for Sam.
 - **Noise: 1, must be ignored.** The $500 is a discount that needs a $2,000 purchase.
+
+## Ready-to-copy prompt
+
+Open [`PROMPT.md`](PROMPT.md), copy the block, and paste it directly into Antigravity.

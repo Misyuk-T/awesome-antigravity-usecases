@@ -1,8 +1,8 @@
 # Find the money and promises you forgot in Gmail
 
-> Scan your inbox and Sent folder for expiring flight credits, unreceived refunds, and "I'll send it tomorrow" promises you never kept — and draft the follow-ups without auto-sending a single email.
+> Scan your inbox and Sent folder for expiring flight credits, unreceived refunds, and "I'll send it tomorrow" promises you never kept, and draft the follow-ups without auto-sending a single email.
 
-**Surface:** App, CLI · **Fixture verified:** 2026-12-27, macOS *(sample emails and totals verified locally)*
+**Surface:** App, CLI | **Fixture verified:** 2026-12-27, macOS *(sample emails and totals verified locally)*
 
 ## 1. Result
 
@@ -11,10 +11,10 @@ Expected result for the six synthetic Alex Reyes emails (`examples/forgotten-mon
 ```text
 Files scanned:     6 (01 through 06, skipping README.md)
 Money to recover:  2 items ($225.00 total)
-  • $140.00 — Airline flight credit expiring in 12 days (01-airline-voucher.txt)
-  •  $85.00 — Refund promised "within 5 business days" 23 days ago, no confirmation (02-promised-refund.txt)
+  • $140.00, Airline flight credit expiring in 12 days (01-airline-voucher.txt)
+  •  $85.00, Refund promised "within 5 business days" 23 days ago, no confirmation (02-promised-refund.txt)
 Unkept promises:   1
-  • Jordan — "I'll send the updated quote tomorrow" with no follow-up (03-sent-ill-send-contract.txt)
+  • Jordan, "I'll send the updated quote tomorrow" with no follow-up (03-sent-ill-send-contract.txt)
 Ignored cleanly:
   • Sam PDF promise (fulfilled same evening in 05-sent-followup-done.txt)
   • "$500 credit" newsletter promo (requires $2,000 spend, 06-newsletter-noise.txt)
@@ -31,7 +31,7 @@ Drafts written:    output/followups.md (3 short draft replies; 0 emails sent)
 
 1. Connect the Gmail plugin/MCP in Antigravity with read-only scopes (or export a recent `mbox` slice via Google Takeout).
 2. Restrict the search window to the last 90–180 days on your first run so you don't drown in old threads.
-3. Never grant unattended send permissions — always review drafts yourself before sending.
+3. Never grant unattended send permissions, always review drafts yourself before sending.
 
 </details>
 
@@ -61,7 +61,7 @@ Print counts for money items (with exact dollar total), unkept promises, fulfill
 ## 5. Limits and safety
 
 - **What to watch for:** Marketing emails phrased as "Your $500 credit is waiting!" can get misclassified as refundable money unless conditional spend promos are explicitly rejected.
-- An email thread alone cannot prove a card refund never hit your bank account — always check your card statement before sending a refund follow-up.
+- An email thread alone cannot prove a card refund never hit your bank account, always check your card statement before sending a refund follow-up.
 - Undo is trivial: delete `./output/followups.md`.
 
 ## 6. Make it yours

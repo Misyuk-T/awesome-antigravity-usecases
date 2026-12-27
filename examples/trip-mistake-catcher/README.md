@@ -9,3 +9,7 @@ Alex lands late on Thursday, May 14, 2026, has four full days in Lisbon from May
 3. **Wrong station.** The 08:39 Intercidades ticket names Lisboa-Oriente as the boarding station. Alex’s note says to walk to Santa Apolónia. Use the station on the ticket.
 
 The fixture includes regular hours for the museum so the Monday conflict is reproducible offline. For an actual visit, check the museum’s current status. [National Tile Museum visitor information](https://www.museusemonumentos.pt/en/museus-e-monumentos/museu-nacional-do-azulejo)
+
+## Ready-to-copy prompt
+
+Open [`PROMPT.md`](PROMPT.md), copy the block, and paste it directly into Antigravity.

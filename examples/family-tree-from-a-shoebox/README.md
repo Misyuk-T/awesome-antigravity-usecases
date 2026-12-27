@@ -17,3 +17,7 @@ Two puzzles are planted on purpose:
 2. **Mykola in Canada.** The letter only says a brother moved there. Photo 3 says "Mykola and Stefa?" with a question mark. The 2019 email confirms the wife's name.
 
 And one trap: there are two Mykolas. Hanna named her son after her brother.
+
+## Ready-to-copy prompt
+
+Open [`PROMPT.md`](PROMPT.md), copy the block, and paste it directly into Antigravity.

@@ -2,16 +2,18 @@
 
 A small collection of workflows where Google Antigravity digs through your local folders, Google Takeout exports, Gmail threads, YouTube history, and photos to build something worth showing a friend.
 
-Every recipe ships with synthetic sample files in [`examples/`](examples/) so you can try it without connecting personal accounts.
+Every recipe ships with synthetic sample files and a ready-to-copy `PROMPT.md` inside [`examples/`](examples/), so you can try it without connecting personal accounts.
 
-## Jump to a recipe
+## Recipes at a glance
 
-- **[Family tree from a shoebox](usecases/google-ecosystem/family-tree-from-a-shoebox.md)** — messy family letters, passport notes, and photo captions → interactive family tree with source citations and flagged date conflicts ([preview](#1-family-tree-from-a-shoebox) · [sample](examples/family-tree-from-a-shoebox/))
-- **[YouTube rabbit holes timeline](usecases/google-ecosystem/youtube-rabbit-holes.md)** — Google Takeout `watch-history.json` → 12-month chart of your seasonal obsessions ([preview](#2-youtube-rabbit-holes-from-google-takeout) · [sample](examples/youtube-rabbit-holes/))
-- **[Trip mistake catcher](usecases/google-ecosystem/trip-mistake-catcher.md)** — Gmail flight/hotel/train bookings + saved Google Maps places → catches late check-ins, closed days, and wrong stations ([preview](#3-catch-travel-mistakes-hiding-in-gmail-bookings) · [sample](examples/trip-mistake-catcher/))
-- **[Grandma's cookbook](usecases/personal-life/grandmas-cookbook.md)** — scans of faded vintage recipe cards → printable side-by-side book that flags unreadable digits instead of guessing ([preview](#4-faded-vintage-recipe-cards-to-printable-book) · [sample](examples/grandmas-cookbook/))
-- **[Forgotten money & promises in Gmail](usecases/google-ecosystem/forgotten-money-and-promises.md)** — finds expiring flight credits, unreceived refunds, and Sent "I'll send it tomorrow" emails you forgot, drafts replies only ([sample](examples/forgotten-money-and-promises/))
-- **[YouTube argument map](usecases/google-ecosystem/youtube-argument-map.md)** — compares competing YouTube tutorials and maps where experts agree vs. contradict each other with timestamps ([sample](examples/youtube-argument-map/))
+| Recipe | What goes in and comes out | Try it |
+|---|---|---|
+| [Family tree from a shoebox](usecases/google-ecosystem/family-tree-from-a-shoebox.md) | Messy letters, passport notes, and photo captions into a clickable family tree with source quotes and flagged date conflicts | [Sample + prompt](examples/family-tree-from-a-shoebox/) |
+| [YouTube rabbit holes](usecases/google-ecosystem/youtube-rabbit-holes.md) | Google Takeout `watch-history.json` into a 12-month chart of your sudden obsessions | [Sample + prompt](examples/youtube-rabbit-holes/) |
+| [Trip mistake catcher](usecases/google-ecosystem/trip-mistake-catcher.md) | Gmail flight, hotel, and train bookings plus saved Maps pins into a pre-flight clash check | [Sample + prompt](examples/trip-mistake-catcher/) |
+| [Grandma's cookbook](usecases/personal-life/grandmas-cookbook.md) | Scans of faded vintage recipe cards into a printable side-by-side book that flags unreadable digits | [Sample + prompt](examples/grandmas-cookbook/) |
+| [Forgotten money & promises](usecases/google-ecosystem/forgotten-money-and-promises.md) | Inbox and Sent emails into a list of expiring credits, missing refunds, and unkept promises (drafts only) | [Sample + prompt](examples/forgotten-money-and-promises/) |
+| [YouTube argument map](usecases/google-ecosystem/youtube-argument-map.md) | Competing YouTube transcripts into an agree vs. disagree matrix with timestamps | [Sample + prompt](examples/youtube-argument-map/) |
 
 ---
 
@@ -21,8 +23,8 @@ Drop old family letters, passport extracts, photo captions, and forwarded emails
 
 ![Interactive Kovalenko family tree with smooth pan and Petro's 1931 vs 3 February 1932 conflict](assets/family-tree-demo.gif)
 
-- **Caught in the sample:** Aunt Olena's 1968 letter says Petro was born in `1931`, while the 1974 passport extract lists `3 February 1932`. It also links "Mykola and Stefa? Winnipeg, 1956" with "Uncle Mykola's wife was Stefania" while keeping Hanna's son Mykola (born `1958`) separate.
-- **[Recipe & prompt →](usecases/google-ecosystem/family-tree-from-a-shoebox.md)** · [Sample archive](examples/family-tree-from-a-shoebox/)
+- **Caught in the sample** Aunt Olena's 1968 letter says Petro was born in `1931`, while the 1974 passport extract lists `3 February 1932`. It also links "Mykola and Stefa? Winnipeg, 1956" with "Uncle Mykola's wife was Stefania" while keeping Hanna's son Mykola (born `1958`) separate.
+- [Full recipe](usecases/google-ecosystem/family-tree-from-a-shoebox.md) | [Copy prompt](examples/family-tree-from-a-shoebox/PROMPT.md) | [Sample folder](examples/family-tree-from-a-shoebox/)
 
 ---
 
@@ -32,8 +34,8 @@ Export `watch-history.json` from Google Takeout and map the sudden obsessions yo
 
 ![12-month editorial bar chart showing 4 seasonal YouTube obsessions across 75 sample opens](assets/youtube-rabbit-holes.png)
 
-- **Watch out for:** Google Takeout only records videos you *opened*, not watch duration. Auto-played Shorts and accidental clicks can inflate a month unless you filter one-off noise.
-- **[Recipe & prompt →](usecases/google-ecosystem/youtube-rabbit-holes.md)** · [Sample Takeout JSON](examples/youtube-rabbit-holes/)
+- **Watch out for** Google Takeout only records videos you *opened*, not watch duration. Auto-played Shorts and accidental clicks can inflate a month unless you filter one-off noise.
+- [Full recipe](usecases/google-ecosystem/youtube-rabbit-holes.md) | [Copy prompt](examples/youtube-rabbit-holes/PROMPT.md) | [Sample folder](examples/youtube-rabbit-holes/)
 
 ---
 
@@ -43,8 +45,8 @@ Point Antigravity at your flight confirmation, hotel booking, train tickets, and
 
 ![Lisbon boarding pass and timeline showing 23:40 arrival missing 22:00 check-in, closed Monday museum, and wrong train station](assets/trip-mistake-catcher.png)
 
-- **Caught in the sample:** Flight lands at `23:40` while guesthouse check-in closes at `22:00`, a museum is planned for Monday when it's closed, and the Porto train leaves from Lisboa-Oriente instead of Santa Apolónia.
-- **[Recipe & prompt →](usecases/google-ecosystem/trip-mistake-catcher.md)** · [Sample Lisbon bookings](examples/trip-mistake-catcher/)
+- **Caught in the sample** Flight lands at `23:40` while guesthouse check-in closes at `22:00`, a museum is planned for Monday when it's closed, and the Porto train leaves from Lisboa-Oriente instead of Santa Apolónia.
+- [Full recipe](usecases/google-ecosystem/trip-mistake-catcher.md) | [Copy prompt](examples/trip-mistake-catcher/PROMPT.md) | [Sample folder](examples/trip-mistake-catcher/)
 
 ---
 
@@ -54,8 +56,8 @@ Feed it scans or phone photos of faded family recipe cards. It builds a print-re
 
 ![Real vintage Pound Cake recipe card beside the clean typed cookbook page](assets/grandmas-cookbook-preview.png)
 
-- **Watch out for:** Without an explicit "never guess" rule, vision models tend to invent a plausible baking quantity right over a faded digit. Flagging `[faded — check original]` keeps the recipe honest.
-- **[Recipe & prompt →](usecases/personal-life/grandmas-cookbook.md)** · [Sample vintage card](examples/grandmas-cookbook/)
+- **Watch out for** Without an explicit "never guess" rule, vision models tend to invent a plausible baking quantity right over a faded digit. Flagging `[faded, check original]` keeps the recipe honest.
+- [Full recipe](usecases/personal-life/grandmas-cookbook.md) | [Copy prompt](examples/grandmas-cookbook/PROMPT.md) | [Sample folder](examples/grandmas-cookbook/)
 
 ---
 
@@ -70,4 +72,4 @@ Feed it scans or phone photos of faded family recipe cards. It builds a print-re
 
 ## Add a recipe
 
-Built a workflow in Antigravity that made you want to text a screenshot to a friend? Drop a small synthetic sample in `examples/<slug>/`, follow the 6-section format in [CONTRIBUTING.md](CONTRIBUTING.md), and open a PR.
+Built a workflow in Antigravity that made you want to text a screenshot to a friend? Drop a small synthetic sample and a `PROMPT.md` in `examples/<slug>/`, follow the 6-section format in [CONTRIBUTING.md](CONTRIBUTING.md), and open a PR.

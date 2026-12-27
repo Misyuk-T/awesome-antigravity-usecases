@@ -2,7 +2,7 @@
 
 > Feed Antigravity transcripts from competing YouTube channels and see where experts actually agree, where they fight, and the exact timestamp behind every claim.
 
-**Surface:** App, CLI · **Fixture verified:** 2026-12-27, macOS *(sample transcripts and timestamps verified locally)*
+**Surface:** App, CLI | **Fixture verified:** 2026-12-27, macOS *(sample transcripts and timestamps verified locally)*
 
 ## 1. Result
 
@@ -51,7 +51,7 @@ Rules:
 - Do NOT write a generic summary of each video one by one.
 - Group claims by specific decision or technique (e.g., WDT tools, paper filters, pre-infusion).
 - Every single claim MUST cite [Channel HH:MM] from the input files.
-- If a channel didn't mention a topic, leave it out — never guess their stance.
+- If a channel didn't mention a topic, leave it out, never guess their stance.
 - Highlight blind-test or measured evidence separately from pure opinion.
 
 Check:

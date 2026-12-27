@@ -24,7 +24,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - name: Verify every recipe has required sections
+      - name: Verify 6-section template and ban em dashes / middle dots
         run: |
           python3 - <<'PY'
           import pathlib, sys
@@ -35,8 +35,13 @@ jobs:
               for h in required:
                   if h not in text:
                       errors.append(f"{md}: missing section '{h}'")
+          for md in sorted(pathlib.Path(".").rglob("*.md")):
+              text = md.read_text(encoding="utf-8")
+              for idx, line in enumerate(text.splitlines(), 1):
+                  if "\u2014" in line or "\u00b7" in line:
+                      errors.append(f"{md}:{idx}: banned em dash or middle dot")
           if errors:
               print("\n".join(errors))
               sys.exit(1)
-          print("All recipes match the required 6-section template.")
+          print("All recipes match the 6-section template with zero em dashes or middle dots.")
           PY
