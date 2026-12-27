@@ -7,7 +7,12 @@
     "visits": 14,
     "km_walked": 62.4,
     "lat": 50.39,
-    "lng": 30.51
+    "lng": 30.51,
+    "stops": [
+      "Holosiivskyi Forest Entrance",
+      "Didorivka Pond",
+      "Park Coffee Kiosk"
+    ]
   },
   {
     "month": "2026-02",
@@ -17,7 +22,12 @@
     "visits": 11,
     "km_walked": 48.1,
     "lat": 50.47,
-    "lng": 30.52
+    "lng": 30.52,
+    "stops": [
+      "Kontraktova Square",
+      "Podil Coffee Roasters",
+      "Andriivskyi Descent"
+    ]
   },
   {
     "month": "2026-03",
@@ -77,6 +87,11 @@
     "visits": 12,
     "km_walked": 54.0,
     "lat": 50.46,
-    "lng": 30.54
+    "lng": 30.54,
+    "stops": [
+      "Pedestrian Bridge",
+      "Trukhaniv Island Beach",
+      "Dnipro Lookout"
+    ]
   }
 ]
