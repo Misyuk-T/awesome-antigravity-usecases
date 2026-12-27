@@ -40,6 +40,8 @@ Ask Antigravity to take the official public driving-theory question bank for you
 
 ![Personal Driving Exam Trainer preview](assets/driving-exam-trainer.png)
 
+*Real production example built with the same architecture (PDR Trener, Ukrainian road-rules edition).*
+
 Try it: [Open sample](examples/driving-exam-trainer/) | [Copy prompt](examples/driving-exam-trainer/PROMPT.md)
 
 ### [Car Size and Garage Fit Comparator](usecases/personal-life/car-size-comparator.md)
@@ -47,6 +49,8 @@ Try it: [Open sample](examples/driving-exam-trainer/) | [Copy prompt](examples/d
 Before buying a car, give Antigravity 2 or 3 candidate models and your tape-measured garage or parking spot dimensions. It draws a true-to-scale SVG side-profile overlay aligned at the front bumper and ground line, then calculates exact mirror clearance through the door frame and how many millimeters you actually have left to open the driver's door inside.
 
 ![Car Size and Garage Fit Comparator preview](assets/car-size-comparator.png)
+
+*Real production example built with the same scaled silhouette architecture (Avtopys / AboutCar comparator, VW Golf 7 vs Toyota RAV4 XA50).*
 
 Try it: [Open sample](examples/car-size-comparator/) | [Copy prompt](examples/car-size-comparator/PROMPT.md)
 

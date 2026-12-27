@@ -4,7 +4,7 @@ Before buying a car, give Antigravity 2 or 3 candidate models and your tape-meas
 
 ![Car Size and Garage Fit Comparator preview](../../assets/car-size-comparator.png)
 
-*Scaled side-profile overlay of VW Golf Mk8, Toyota RAV4 Hybrid, and Tesla Model Y inside a 4900 mm garage.*
+*Real production example built with the same scaled silhouette architecture (Avtopys / AboutCar size comparator, VW Golf 7 vs Toyota RAV4 XA50). The sample prompt generates an offline garage-fit comparator from cars.json and my-garage.txt.*
 
 ## Why it is worth running
 

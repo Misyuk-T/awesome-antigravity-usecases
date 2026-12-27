@@ -4,7 +4,7 @@ Turn your Google Takeout archive into a personal offline Year in Review. Instead
 
 ![Google Takeout 2026 Life Wrapped dashboard preview](../../assets/google-takeout-life-wrapped.png)
 
-*Generated directly from the 5 local JSON files in the sample folder.*
+*Preview rendered from the 5 local JSON files in the sample folder (using OpenStreetMap tiles for the preview map).*
 
 ## Why it is worth running
 

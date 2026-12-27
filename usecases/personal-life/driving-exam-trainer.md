@@ -4,7 +4,7 @@ Ask Antigravity to take the official public driving-theory question bank for you
 
 ![Personal Driving Exam Trainer preview](../../assets/driving-exam-trainer.png)
 
-*Generated from the 8-question synthetic demo bank in official-questions.json (swap in your official government bank for real exam prep).*
+*Real production example built with the same architecture (PDR Trener, Ukrainian road-rules edition). The sample prompt generates an offline English trainer from official-questions.json.*
 
 ## Why it is worth running
 
