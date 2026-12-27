@@ -2,7 +2,7 @@
 
 > Scan your inbox and Sent folder for expiring flight credits, unreceived refunds, and "I'll send it tomorrow" promises you never kept — and draft the follow-ups without auto-sending a single email.
 
-**Tested:** 2026-12-27, macOS
+**Surface:** App, CLI · **Fixture verified:** 2026-12-27, macOS *(sample emails and totals verified locally)*
 
 ## 1. Result
 
@@ -60,7 +60,7 @@ Print counts for money items (with exact dollar total), unkept promises, fulfill
 
 ## 5. Limits and safety
 
-- **Where it screwed up:** On early runs without an explicit promo filter, marketing emails phrased as "Your $500 credit is waiting!" got counted as real refundable money. Adding a rule to reject conditional spend promos fixed it.
+- **What to watch for:** Marketing emails phrased as "Your $500 credit is waiting!" can get misclassified as refundable money unless conditional spend promos are explicitly rejected.
 - An email thread alone cannot prove a card refund never hit your bank account — always check your card statement before sending a refund follow-up.
 - Undo is trivial: delete `./output/followups.md`.
 

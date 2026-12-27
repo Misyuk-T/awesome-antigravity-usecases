@@ -2,18 +2,18 @@
 
 > Drop messy family letters, photo captions, and Drive/Gmail notes into one folder and get a clickable family tree where every link cites its source — and date conflicts stay visible.
 
-**Tested:** 2026-12-27, macOS
+**Surface:** App, CLI · **Fixture verified:** 2026-12-27, macOS *(sample archive verified locally; preview rendered from generated HTML)*
 
 ## 1. Result
 
 ![Interactive Kovalenko family tree with source evidence and flagged 1931 vs 1932 conflict](../../assets/family-tree-demo.gif)
 
-Running the prompt on the four synthetic Kovalenko family files (`examples/family-tree-from-a-shoebox/`, skipping `README.md`) maps **11 people across 4 generations**, cites every edge, and catches both planted puzzles plus the two-Mykolas trap:
+Running the prompt on the four synthetic Kovalenko family files (`examples/family-tree-from-a-shoebox/`, skipping `README.md`) maps **12 people across 4 generations**, cites every edge, and catches both planted puzzles plus the two-Mykolas trap:
 
 ```text
 Files read:  4 (1968-letter-from-aunt-olena.txt, 1974-passport-extract-petro.txt,
                 2019-cousin-email-thread.txt, photo-back-notes.txt)
-People:      11 (Mariia & Stepan -> Petro, Hanna, Uncle Mykola -> Nadia, Larysa,
+People:      12 (Mariia & Stepan -> Petro, Hanna, Uncle Mykola -> Nadia, Larysa,
                  Mykola [b. 1958] -> Daryna; plus spouses Vira & Stefania, Aunt Olena)
 Conflicts:   1 -> Petro Kovalenko birth year:
                   • 1931 (1968-letter-from-aunt-olena.txt)
@@ -31,7 +31,7 @@ Trap caught: Kept Uncle Mykola (Winnipeg, married Stefania) separate from
 <summary>Connecting your real Google Drive &amp; Gmail instead of the sample</summary>
 
 1. Put scanned letters, passport photos, and handwritten notes into one local folder (or connect Google Drive / Gmail read-only via Antigravity Workspace plugins).
-2. Always keep real family scans offline if you prefer not to upload personal documents — local files work identically.
+2. Use the synthetic sample with cloud-backed agents. For private family archives, check where your selected model processes files before sharing them, or use a local-only runtime if the data must stay on your machine.
 
 </details>
 
@@ -61,7 +61,7 @@ Print a summary of files read, total people, every flagged conflict, and confirm
 
 ## 5. Limits and safety
 
-- **Where it screwed up:** Without an explicit "watch out for shared first names" rule, models frequently merged Uncle Mykola (in Canada) with Hanna's son Mykola (born 1958), or silently picked `1932` from the passport and erased Aunt Olena's `1931` letter. Keeping both rules in the prompt stops both bugs.
+- **What to watch for:** Without an explicit "watch out for shared first names" rule, models can merge Uncle Mykola (in Canada) with Hanna's son Mykola (born 1958), or silently pick `1932` from the passport and drop Aunt Olena's `1931` letter. Keeping both guards in the prompt prevents both mistakes.
 - Real family archives contain living relatives' birth dates and addresses — keep the generated HTML private and never commit real personal scans to public GitHub repos.
 - Undo is trivial: delete `./output/family-tree.html`.
 

@@ -2,7 +2,7 @@
 
 > Feed Antigravity photos of handwritten family recipes and get a clean, printable side-by-side book that keeps the original card next to the typed text — and marks unreadable smudges instead of guessing.
 
-**Tested:** 2026-12-27, macOS
+**Surface:** App, CLI · **Fixture verified:** 2026-12-27, macOS *(sample stained card and side-by-side layout verified locally)*
 
 ## 1. Result
 
@@ -47,7 +47,7 @@ List every card processed and every [illegible — check original] marker so a f
 
 ## 5. Limits and safety
 
-- **Where it screwed up:** Without an explicit "never guess" rule, vision models almost always hallucinate a plausible baking quantity ("1 tbsp butter") right over a coffee stain. Highlighting `[illegible — check original]` in amber forces a human to check the scan.
+- **What to watch for:** Without an explicit "never guess" rule, vision models tend to invent a plausible baking quantity right over a coffee stain. Highlighting `[illegible — check original]` in amber forces a human to check the scan.
 - Cursive Cyrillic or older 1950s–1970s handwriting can still misread similar letters; keeping the original photo right next to the text lets relatives spot mistakes in seconds.
 
 ## 6. Make it yours

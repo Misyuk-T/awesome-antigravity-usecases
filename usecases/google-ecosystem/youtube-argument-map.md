@@ -1,8 +1,8 @@
-# Turn 14 hours of YouTube videos into one argument map
+# Compare competing YouTube tutorials into one argument map
 
 > Feed Antigravity transcripts from competing YouTube channels and see where experts actually agree, where they fight, and the exact timestamp behind every claim.
 
-**Tested:** 2026-12-27, macOS
+**Surface:** App, CLI · **Fixture verified:** 2026-12-27, macOS *(sample transcripts and timestamps verified locally)*
 
 ## 1. Result
 
@@ -22,6 +22,9 @@ DISAGREE
   • BeanLab [08:20]: Skip unless pulling 1:3 turbo shots (strips body)
   • CounterBarista [06:15]: Best cheap upgrade (higher extraction, cleaner cup)
   • ExtractionNotes [05:40]: +1.2% yield, but 4/10 blind tasters preferred heavier texture
+- RDT water spritzing
+  • BeanLab [11:05]: Grind temperature matters more than RDT spritzing
+  • CounterBarista [09:40]: Always spritz once with RDT water to kill static retention
 ```
 
 ## 2. You need
@@ -63,7 +66,7 @@ Verify that every timestamp in ./output/argument-map.md appears verbatim in the 
 
 ## 5. Limits and safety
 
-- **Where it screwed up:** On early runs without the "do not summarize video by video" rule, it wrote three polite book reports and smoothed over the contradictions so everyone sounded reasonable. Forcing an explicit `Disagree` table fixed it.
+- **What to watch for:** Without an explicit "do not summarize video by video" rule, models tend to write polite book reports that smooth over real contradictions. Forcing an explicit `Disagree` section keeps conflicts visible.
 - Auto-generated YouTube captions frequently mangle brand names and numbers ("64mm" becomes "64 am"), so sanity-check any surprising number at the linked timestamp.
 
 ## 6. Make it yours
