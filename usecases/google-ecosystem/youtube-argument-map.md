@@ -6,7 +6,7 @@
 
 ## 1. Result
 
-Running the prompt on the three synthetic espresso transcripts in `examples/youtube-argument-map/` separates consensus from real disagreements instead of giving a generic summary:
+Expected result for the three synthetic espresso transcripts in `examples/youtube-argument-map/`: separates consensus from real disagreements instead of giving a generic summary:
 
 ```text
 AGREE (2+ channels)

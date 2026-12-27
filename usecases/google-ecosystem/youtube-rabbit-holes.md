@@ -43,7 +43,7 @@ Write a warm editorial timeline to ./output/youtube-rabbit-holes.html. Show the 
 
 ## 5. Limits and safety
 
-**Where it screwed up** · Counting every February row gave 19 instead of 18 because a live music set slipped in. A real export has another wrinkle. Takeout includes no watch duration, so autoplayed Shorts and accidental clicks can inflate a topic even when the titles fit. Review suspicious entries and filter the ones you recognize.
+**What to watch for** · Counting every February row would give 19 instead of 18 because a live music set sits in that month. A real export has another wrinkle: Takeout includes no watch duration, so autoplayed Shorts and accidental clicks can inflate a topic even when the titles fit. Review suspicious entries and filter the ones you recognize.
 
 Keep personal history 100% local after export. Use a local-only runtime for the analysis and open the generated HTML offline. Use the fictional sample with a cloud-backed agent. To undo, delete the generated HTML.
 

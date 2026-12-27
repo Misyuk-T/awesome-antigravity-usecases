@@ -8,7 +8,7 @@
 
 ![Original stained handwritten recipe card beside the clean typed page](../../assets/grandmas-cookbook-preview.png)
 
-Running the prompt on the synthetic stained recipe card produces `output/cookbook.html` (ready to print or save as PDF) with the original photo beside the transcription and the coffee smudge explicitly flagged:
+Expected result for the synthetic stained recipe card: produces `output/cookbook.html` (ready to print or save as PDF) with the original photo beside the transcription and the coffee smudge explicitly flagged:
 
 ```text
 Cards processed: 1 (01-apple-sharlotka-1979.png)

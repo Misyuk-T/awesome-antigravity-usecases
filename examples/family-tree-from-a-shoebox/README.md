@@ -1,6 +1,6 @@
 # Sample shoebox: the Kovalenko family
 
-**The Kovalenko family is invented; the output isn't.** Every name, date and document here was written for this sample. The results in the recipe come from running the prompt on these files.
+Every name, date, and document here was invented for this sample archive.
 
 | File | What it is |
 | --- | --- |

@@ -8,7 +8,7 @@
 
 ![Interactive Kovalenko family tree with source evidence and flagged 1931 vs 1932 conflict](../../assets/family-tree-demo.gif)
 
-Running the prompt on the four synthetic Kovalenko family files (`examples/family-tree-from-a-shoebox/`, skipping `README.md`) maps **12 people across 4 generations**, cites every edge, and catches both planted puzzles plus the two-Mykolas trap:
+Expected result for the four synthetic Kovalenko family files (`examples/family-tree-from-a-shoebox/`, skipping `README.md`): maps **12 people across 4 generations**, cites every edge, and catches both planted puzzles plus the two-Mykolas trap:
 
 ```text
 Files read:  4 (1968-letter-from-aunt-olena.txt, 1974-passport-extract-petro.txt,
@@ -24,7 +24,7 @@ Trap caught: Kept Uncle Mykola (Winnipeg, married Stefania) separate from
 
 ## 2. You need
 
-- Sample archive: [`examples/family-tree-from-a-shoebox/`](../../examples/family-tree-from-a-shoebox/) *(the Kovalenko family is invented; the output isn't)*
+- Sample archive: [`examples/family-tree-from-a-shoebox/`](../../examples/family-tree-from-a-shoebox/) *(synthetic Kovalenko family sample)*
 - Any modern browser to open the generated `output/family-tree.html`
 
 <details>

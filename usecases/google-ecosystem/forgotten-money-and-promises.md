@@ -6,7 +6,7 @@
 
 ## 1. Result
 
-Running the prompt on the six synthetic Alex Reyes emails (`examples/forgotten-money-and-promises/`, treating `2026-12-27` as today and skipping `README.md`) isolates the real money and unkept promises while ignoring promos and already-completed threads:
+Expected result for the six synthetic Alex Reyes emails (`examples/forgotten-money-and-promises/`, treating `2026-12-27` as today and skipping `README.md`): isolates the real money and unkept promises while ignoring promos and already-completed threads:
 
 ```text
 Files scanned:     6 (01 through 06, skipping README.md)
