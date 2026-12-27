@@ -1,44 +1,114 @@
 [
   {
-    "month": "2026-02",
     "topic": "Deep-sea submersibles",
-    "opens": 18,
+    "monthly_opens": [
+      5,
+      19,
+      6,
+      2,
+      0,
+      0,
+      0,
+      1,
+      2,
+      0,
+      0,
+      0
+    ],
+    "total_opens": 35,
+    "peak_month": "2026-02",
     "sample_titles": [
       "How deep-sea pressure hulls survive 4,000 meters",
       "Inside a research bathyscaphe dive"
     ]
   },
   {
-    "month": "2026-05",
     "topic": "Sourdough fermentation",
-    "opens": 16,
+    "monthly_opens": [
+      0,
+      0,
+      3,
+      9,
+      15,
+      11,
+      5,
+      3,
+      1,
+      2,
+      1,
+      0
+    ],
+    "total_opens": 50,
+    "peak_month": "2026-05",
     "sample_titles": [
       "Hydration math for country loaves",
       "Fixing gummy crumb in cold-proofed dough"
     ]
   },
   {
-    "month": "2026-08",
     "topic": "Split mechanical keyboards",
-    "opens": 18,
+    "monthly_opens": [
+      0,
+      0,
+      0,
+      0,
+      1,
+      4,
+      13,
+      24,
+      12,
+      5,
+      2,
+      1
+    ],
+    "total_opens": 62,
+    "peak_month": "2026-08",
     "sample_titles": [
       "Building a 36-key column-staggered board",
       "Comparing silent tactile switches on tape"
     ]
   },
   {
-    "month": "2026-11",
     "topic": "Manual espresso dialing",
-    "opens": 15,
+    "monthly_opens": [
+      2,
+      2,
+      3,
+      2,
+      3,
+      2,
+      3,
+      4,
+      5,
+      9,
+      17,
+      12
+    ],
+    "total_opens": 64,
+    "peak_month": "2026-11",
     "sample_titles": [
       "Why light roasts channel at 9 bars",
       "Lever espresso pressure profiles explained"
     ]
   },
   {
-    "month": "2026-12",
     "topic": "Other one-off opens",
-    "opens": 8,
+    "monthly_opens": [
+      1,
+      1,
+      2,
+      1,
+      1,
+      2,
+      1,
+      1,
+      2,
+      1,
+      1,
+      2
+    ],
+    "total_opens": 16,
+    "peak_month": "various",
     "sample_titles": [
       "Evening news recap",
       "Winter tire test 2026"

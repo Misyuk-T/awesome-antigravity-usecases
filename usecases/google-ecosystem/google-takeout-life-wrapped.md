@@ -38,7 +38,7 @@ Print a reconciliation tally for total km walked, total photos, total music play
 Sample folder: [examples/google-takeout-life-wrapped/](../../examples/google-takeout-life-wrapped/)
 
 - Totals 348.6 km walked across 6 cities (Kyiv, Lviv, Lisbon, Porto, Yaremche, Krakow)
-- Summarizes 534 photos (peak 188 in Lisbon and Porto), 189 top music plays, and 67 YouTube topic opens plus 8 other opens
+- Summarizes 534 photos (peak 188 in Lisbon and Porto), 189 top music plays, and 211 YouTube topic opens across 12 months plus 16 other opens (227 total)
 - Cross-references Search themes by quarter and reconciles every count back to the JSON files
 
 ## Use it on your own data

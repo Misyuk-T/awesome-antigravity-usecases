@@ -8,15 +8,25 @@ Note on samples: 6 of the 7 sample folders use synthetic fixtures. Grandma's Han
 
 | Recipe | Input -> Output | Try it |
 | --- | --- | --- |
-| [Autonomous Family Tree Researcher](usecases/google-ecosystem/autonomous-family-tree-researcher.md) | Handwritten parish scans, letters, and public archives -> clickable offline family tree with source citations and conflict badges | [Sample](examples/autonomous-family-tree-researcher/) / [Prompt](examples/autonomous-family-tree-researcher/PROMPT.md) |
-| [Google Takeout Life Wrapped](usecases/google-ecosystem/google-takeout-life-wrapped.md) | Location Timeline, YouTube Music, Watch History, Photos EXIF, and Search -> one offline Spotify-Wrapped style year in review | [Sample](examples/google-takeout-life-wrapped/) / [Prompt](examples/google-takeout-life-wrapped/PROMPT.md) |
-| [Personal Driving Exam Trainer](usecases/personal-life/driving-exam-trainer.md) | Public government driving-test questions -> offline HTML quiz app with mistake tracking and spaced repetition | [Sample](examples/driving-exam-trainer/) / [Prompt](examples/driving-exam-trainer/PROMPT.md) |
 | [Car Size and Garage Fit Comparator](usecases/personal-life/car-size-comparator.md) | Exterior dimensions of 2 to 3 cars + tape-measured garage -> scaled SVG silhouette overlay and door-clearance verdict | [Sample](examples/car-size-comparator/) / [Prompt](examples/car-size-comparator/PROMPT.md) |
+| [Autonomous Family Tree Researcher](usecases/google-ecosystem/autonomous-family-tree-researcher.md) | Handwritten parish scans, letters, and public archives -> clickable offline family tree with source citations and conflict badges | [Sample](examples/autonomous-family-tree-researcher/) / [Prompt](examples/autonomous-family-tree-researcher/PROMPT.md) |
+| [Personal Driving Exam Trainer](usecases/personal-life/driving-exam-trainer.md) | Public government driving-test questions -> offline HTML quiz app with mistake tracking and spaced repetition | [Sample](examples/driving-exam-trainer/) / [Prompt](examples/driving-exam-trainer/PROMPT.md) |
+| [Google Takeout Life Wrapped](usecases/google-ecosystem/google-takeout-life-wrapped.md) | Location Timeline, YouTube Music, Watch History, Photos EXIF, and Search -> one offline Spotify-Wrapped style year in review | [Sample](examples/google-takeout-life-wrapped/) / [Prompt](examples/google-takeout-life-wrapped/PROMPT.md) |
 | [Trip Mistake Catcher](usecases/google-ecosystem/trip-mistake-catcher.md) | Flight, hotel, museum, train emails + saved Maps pins -> catches booking clashes before departure and builds a phone-friendly plan | [Sample](examples/trip-mistake-catcher/) / [Prompt](examples/trip-mistake-catcher/PROMPT.md) |
 | [Grandma's Handwritten Cookbook](usecases/personal-life/grandmas-cookbook.md) | Photographed vintage recipe cards -> print-ready side-by-side book with verbatim wording and explicit [faded, check original] flags | [Sample](examples/grandmas-cookbook/) / [Prompt](examples/grandmas-cookbook/PROMPT.md) |
 | [Forgotten Money and Unkept Promises](usecases/google-ecosystem/forgotten-money-and-promises.md) | Inbox and Sent emails -> finds expiring credits, stalled refunds, and unfulfilled promises, then writes local draft follow-ups only | [Sample](examples/forgotten-money-and-promises/) / [Prompt](examples/forgotten-money-and-promises/PROMPT.md) |
 
 ## Showcase
+
+### [Car Size and Garage Fit Comparator](usecases/personal-life/car-size-comparator.md)
+
+Before buying a car, give Antigravity 2 or 3 candidate models and your tape-measured garage or parking spot dimensions. It draws a true-to-scale SVG side-profile overlay aligned at the front bumper and ground line, then calculates exact mirror clearance through the door frame and how many millimeters you actually have left to open the driver's door inside.
+
+![Car Size and Garage Fit Comparator preview](assets/car-size-comparator.png)
+
+*Real production example built with the same scaled silhouette architecture (Avtopys / AboutCar comparator, VW Golf 7 vs Toyota RAV4 XA50).*
+
+Try it: [Open sample](examples/car-size-comparator/) | [Copy prompt](examples/car-size-comparator/PROMPT.md)
 
 ### [Autonomous Family Tree Researcher](usecases/google-ecosystem/autonomous-family-tree-researcher.md)
 
@@ -25,14 +35,6 @@ Let Antigravity work in the background while you go for a walk. It reads messy l
 ![Interactive family tree demo](assets/family-tree-demo.gif)
 
 Try it: [Open sample](examples/autonomous-family-tree-researcher/) | [Copy prompt](examples/autonomous-family-tree-researcher/PROMPT.md)
-
-### [Google Takeout Life Wrapped](usecases/google-ecosystem/google-takeout-life-wrapped.md)
-
-Turn your Google Takeout archive into a personal offline Year in Review. Instead of looking at one flat chart, Antigravity cross-references where you actually walked and traveled (Location Timeline), what you listened to late at night (YouTube Music), which rabbit holes took over each season (YouTube Watch History), where you took the most photos (Photos EXIF), and how your Search curiosity shifted across the year.
-
-![Google Takeout 2026 Life Wrapped dashboard preview](assets/google-takeout-life-wrapped.png)
-
-Try it: [Open sample](examples/google-takeout-life-wrapped/) | [Copy prompt](examples/google-takeout-life-wrapped/PROMPT.md)
 
 ### [Personal Driving Exam Trainer](usecases/personal-life/driving-exam-trainer.md)
 
@@ -44,15 +46,13 @@ Ask Antigravity to take the official public driving-theory question bank for you
 
 Try it: [Open sample](examples/driving-exam-trainer/) | [Copy prompt](examples/driving-exam-trainer/PROMPT.md)
 
-### [Car Size and Garage Fit Comparator](usecases/personal-life/car-size-comparator.md)
+### [Google Takeout Life Wrapped](usecases/google-ecosystem/google-takeout-life-wrapped.md)
 
-Before buying a car, give Antigravity 2 or 3 candidate models and your tape-measured garage or parking spot dimensions. It draws a true-to-scale SVG side-profile overlay aligned at the front bumper and ground line, then calculates exact mirror clearance through the door frame and how many millimeters you actually have left to open the driver's door inside.
+Turn your Google Takeout archive into a personal offline Year in Review. Instead of looking at one flat chart, Antigravity cross-references where you actually walked and traveled (Location Timeline), what you listened to late at night (YouTube Music), which rabbit holes took over each season (YouTube Watch History), where you took the most photos (Photos EXIF), and how your Search curiosity shifted across the year.
 
-![Car Size and Garage Fit Comparator preview](assets/car-size-comparator.png)
+![Google Takeout 2026 Life Wrapped dashboard preview](assets/google-takeout-life-wrapped.png)
 
-*Real production example built with the same scaled silhouette architecture (Avtopys / AboutCar comparator, VW Golf 7 vs Toyota RAV4 XA50).*
-
-Try it: [Open sample](examples/car-size-comparator/) | [Copy prompt](examples/car-size-comparator/PROMPT.md)
+Try it: [Open sample](examples/google-takeout-life-wrapped/) | [Copy prompt](examples/google-takeout-life-wrapped/PROMPT.md)
 
 ### [Trip Mistake Catcher](usecases/google-ecosystem/trip-mistake-catcher.md)
 

@@ -17,5 +17,5 @@ Grab the ready-to-paste prompt in [PROMPT.md](PROMPT.md).
 ## Expected result
 
 - Totals 348.6 km walked across 6 cities (Kyiv, Lviv, Lisbon, Porto, Yaremche, Krakow)
-- Summarizes 534 photos (peak 188 in Lisbon and Porto), 189 top music plays, and 67 YouTube topic opens plus 8 other opens
+- Summarizes 534 photos (peak 188 in Lisbon and Porto), 189 top music plays, and 211 YouTube topic opens across 12 months plus 16 other opens (227 total)
 - Cross-references Search themes by quarter and reconciles every count back to the JSON files
