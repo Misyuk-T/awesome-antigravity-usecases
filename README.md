@@ -9,7 +9,7 @@ Every recipe ships with synthetic sample files in [`examples/`](examples/) so yo
 - **[Family tree from a shoebox](usecases/google-ecosystem/family-tree-from-a-shoebox.md)** — messy family letters, passport notes, and photo captions → interactive family tree with source citations and flagged date conflicts ([preview](#1-family-tree-from-a-shoebox) · [sample](examples/family-tree-from-a-shoebox/))
 - **[YouTube rabbit holes timeline](usecases/google-ecosystem/youtube-rabbit-holes.md)** — Google Takeout `watch-history.json` → 12-month chart of your seasonal obsessions ([preview](#2-youtube-rabbit-holes-from-google-takeout) · [sample](examples/youtube-rabbit-holes/))
 - **[Trip mistake catcher](usecases/google-ecosystem/trip-mistake-catcher.md)** — Gmail flight/hotel/train bookings + saved Google Maps places → catches late check-ins, closed days, and wrong stations ([preview](#3-catch-travel-mistakes-hiding-in-gmail-bookings) · [sample](examples/trip-mistake-catcher/))
-- **[Grandma's cookbook](usecases/personal-life/grandmas-cookbook.md)** — photos of stained handwritten recipe cards → printable side-by-side book that flags unreadable smudges instead of guessing ([preview](#4-stained-handwritten-recipe-cards-to-printable-book) · [sample](examples/grandmas-cookbook/))
+- **[Grandma's cookbook](usecases/personal-life/grandmas-cookbook.md)** — scans of faded vintage recipe cards → printable side-by-side book that flags unreadable digits instead of guessing ([preview](#4-faded-vintage-recipe-cards-to-printable-book) · [sample](examples/grandmas-cookbook/))
 - **[Forgotten money & promises in Gmail](usecases/google-ecosystem/forgotten-money-and-promises.md)** — finds expiring flight credits, unreceived refunds, and Sent "I'll send it tomorrow" emails you forgot, drafts replies only ([sample](examples/forgotten-money-and-promises/))
 - **[YouTube argument map](usecases/google-ecosystem/youtube-argument-map.md)** — compares competing YouTube tutorials and maps where experts agree vs. contradict each other with timestamps ([sample](examples/youtube-argument-map/))
 
@@ -48,14 +48,14 @@ Point Antigravity at your flight confirmation, hotel booking, train tickets, and
 
 ---
 
-## 4. Stained handwritten recipe cards to printable book
+## 4. Faded vintage recipe cards to printable book
 
-Feed it phone photos of faded, coffee-stained family recipe cards. It builds a print-ready book that keeps the original photo beside the clean text, preserves margin notes verbatim, and flags unreadable smudges instead of hallucinating measurements.
+Feed it scans or phone photos of faded family recipe cards. It builds a print-ready book that keeps the original scan beside the clean text, preserves personal wording verbatim, and flags faded numbers instead of hallucinating measurements.
 
-![Real handwritten stained recipe card beside the clean typed cookbook page](assets/grandmas-cookbook-preview.png)
+![Real vintage Pound Cake recipe card beside the clean typed cookbook page](assets/grandmas-cookbook-preview.png)
 
-- **Watch out for:** Without an explicit "never guess" rule, vision models tend to invent a plausible baking quantity right over a coffee blotch. Flagging `[illegible — check original]` keeps the recipe honest.
-- **[Recipe & prompt →](usecases/personal-life/grandmas-cookbook.md)** · [Sample stained card](examples/grandmas-cookbook/)
+- **Watch out for:** Without an explicit "never guess" rule, vision models tend to invent a plausible baking quantity right over a faded digit. Flagging `[faded — check original]` keeps the recipe honest.
+- **[Recipe & prompt →](usecases/personal-life/grandmas-cookbook.md)** · [Sample vintage card](examples/grandmas-cookbook/)
 
 ---
 
