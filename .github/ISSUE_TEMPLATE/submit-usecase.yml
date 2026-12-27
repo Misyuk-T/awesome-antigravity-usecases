@@ -1,0 +1,38 @@
+name: Submit a use case
+description: Suggest a practical, non-boring Google Antigravity workflow for this list.
+title: "[Use case] "
+labels: ["use-case"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for sharing an Antigravity workflow. No PR needed, fill in the details below and we can turn it into a full recipe with a sample folder.
+  - type: input
+    id: title
+    attributes:
+      label: Use case name
+      placeholder: e.g. Personal Tax Receipt Organizer
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: What does it do?
+      description: Briefly describe the input, what Antigravity produces, and why it is genuinely useful.
+    validations:
+      required: true
+  - type: textarea
+    id: prompt
+    attributes:
+      label: Copy-paste prompt
+      description: Paste the prompt you actually use (Goal, Input, Output, Rules, Check).
+      render: text
+    validations:
+      required: true
+  - type: input
+    id: category
+    attributes:
+      label: Category
+      placeholder: google-ecosystem or personal-life
+    validations:
+      required: false
