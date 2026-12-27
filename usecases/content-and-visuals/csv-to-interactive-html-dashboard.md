@@ -6,6 +6,8 @@
 
 ## 1. Result
 
+![Interactive HTML dashboard generated from saas-orders-2026.csv](../../assets/csv-dashboard-demo.gif)
+
 Running the prompt on the 60-row synthetic sample produces a single standalone `output/dashboard.html` file (zero external CDN dependencies) plus a console verification check matching the raw CSV:
 
 ```text

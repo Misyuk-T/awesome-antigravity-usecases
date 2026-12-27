@@ -6,6 +6,8 @@
 
 ## 1. Result
 
+![Extracted frames from demo-walkthrough.mp4](../../assets/video-to-guide-strip.png)
+
 Running the workflow on the 6-second synthetic sample video produces `output/guide.md` and three cropped PNG screenshots extracted at each transition:
 
 ```text

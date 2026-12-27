@@ -1,43 +1,78 @@
-# Awesome Antigravity Use Cases
+<div align="center">
 
-[![Check Links and Recipe Structure](https://github.com/Misyuk-T/awesome-antigravity-usecases/actions/workflows/check-links.yml/badge.svg)](https://github.com/Misyuk-T/awesome-antigravity-usecases/actions/workflows/check-links.yml)
+# awesome-antigravity-usecases
 
-Reproducible, copy-paste workflows for **Google Antigravity** (App, IDE, and CLI) that solve real problems a plain chat window cannot handle — local files, terminal scripts, browser automation, scheduled jobs, and multimodal artifacts.
+**Real things Google Antigravity can do on your machine.**  
+Local files, scripts, browser checks, scheduled cleanups, and standalone artifacts. No "write me an email" prompts.
 
-> **Unofficial community collection.** Every recipe includes a synthetic sample in [`examples/`](examples/) so you can run it safely in 2 minutes without uploading private data.
+[![Links & Structure](https://github.com/Misyuk-T/awesome-antigravity-usecases/actions/workflows/check-links.yml/badge.svg)](https://github.com/Misyuk-T/awesome-antigravity-usecases/actions/workflows/check-links.yml)
+&nbsp;
+[Browse recipes](#recipes) · [Try a sample](examples/) · [Add yours](CONTRIBUTING.md)
 
----
+<br>
 
-## Start Here
+<img src="assets/csv-dashboard-demo.gif" alt="Offline HTML dashboard generated from a local CSV file with live working filters" width="820">
 
-| I want to… | Surface | Category | Recipe |
+<sub>Built locally from <code>examples/csv-to-interactive-html-dashboard/saas-orders-2026.csv</code> — one offline HTML file, zero external CDNs, totals checked against the raw CSV.</sub>
+
+</div>
+
+<br>
+
+Most "AI use case" repos are just text prompts you could paste into any chat box. Everything here actually needs an agent with access to your folders, terminal, or scheduler — and ships with synthetic sample files in [`examples/`](examples/) so you can run it in 2 minutes without touching private data.
+
+## Recipes
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="usecases/content-and-visuals/csv-to-interactive-html-dashboard.md">
+        <img src="assets/csv-dashboard-preview.png" alt="Interactive HTML dashboard preview" width="100%">
+      </a>
+      <br><br>
+      <strong><a href="usecases/content-and-visuals/csv-to-interactive-html-dashboard.md">CSV file → offline HTML dashboard</a></strong><br>
+      <code>App, CLI</code> · Turns a raw CSV into one interactive HTML file you can email or open offline, with totals reconciled by a script.
+    </td>
+    <td width="50%" valign="top">
+      <a href="usecases/files-and-docs/receipts-folder-to-expense-spreadsheet.md">
+        <img src="assets/invoice-sample-preview.png" alt="Synthetic PDF invoice fixture" width="100%">
+      </a>
+      <br><br>
+      <strong><a href="usecases/files-and-docs/receipts-folder-to-expense-spreadsheet.md">Folder of PDF invoices → reconciled spreadsheet</a></strong><br>
+      <code>App, CLI</code> · Extracts vendor, date, currency and total from a folder of PDFs, flags duplicates, and keeps USD/EUR totals separate.
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="usecases/content-and-visuals/screen-recording-to-step-by-step-guide.md">
+        <img src="assets/video-to-guide-strip.png" alt="Extracted frames from a screen recording" width="100%">
+      </a>
+      <br><br>
+      <strong><a href="usecases/content-and-visuals/screen-recording-to-step-by-step-guide.md">Screen recording → Markdown guide with frames</a></strong><br>
+      <code>App, CLI</code> · Finds each UI step in a video, extracts crisp PNGs locally with <code>ffmpeg</code>, and writes a clean walkthrough.
+    </td>
+    <td width="50%" valign="top">
+      <pre>Scanned: 6 files
+Moved to _to-review-2026-12-27/: 3
+  old-app-installer.dmg (45d)
+  old-tool-setup.pkg    (45d)
+  report (1).pdf        (duplicate)
+Deleted: 0  |  Undo script ready</pre>
+      <strong><a href="usecases/scheduled-automations/weekly-downloads-folder-cleanup.md">Weekly Downloads cleanup (with full undo)</a></strong><br>
+      <code>App /automation</code> · Moves old installers and exact duplicates into a review folder and writes a rollback script. Never deletes files.
+    </td>
+  </tr>
+</table>
+
+## Quick index
+
+| Task | Input → Output | Surface | Sample included |
 |---|---|---|---|
-| Turn a folder of PDF invoices into a reconciled Excel workbook | App, CLI | Files & Docs | [PDF Invoices → Excel](usecases/files-and-docs/receipts-folder-to-expense-spreadsheet.md) |
-| Turn a CSV file into an offline interactive HTML dashboard | App, CLI | Content & Visuals | [CSV → HTML Dashboard](usecases/content-and-visuals/csv-to-interactive-html-dashboard.md) |
-| Auto-clean my Downloads folder every week (with full undo) | App (`/automation`) | Scheduled | [Weekly Downloads Cleanup](usecases/scheduled-automations/weekly-downloads-folder-cleanup.md) |
-| Turn a screen recording into a Markdown guide with screenshots | App, CLI | Content & Visuals | [Video → Step-by-Step Guide](usecases/content-and-visuals/screen-recording-to-step-by-step-guide.md) |
+| [PDF invoices to spreadsheet](usecases/files-and-docs/receipts-folder-to-expense-spreadsheet.md) | 5 PDFs → `.xlsx` + duplicates report | App, CLI | [`5 synthetic PDFs`](examples/receipts-folder-to-expense-spreadsheet/) |
+| [CSV to interactive dashboard](usecases/content-and-visuals/csv-to-interactive-html-dashboard.md) | `.csv` → standalone `dashboard.html` | App, CLI | [`60-row CSV`](examples/csv-to-interactive-html-dashboard/) |
+| [Screen recording to guide](usecases/content-and-visuals/screen-recording-to-step-by-step-guide.md) | `.mp4` → `guide.md` + PNG frames | App, CLI | [`6s demo video`](examples/screen-recording-to-step-by-step-guide/) |
+| [Weekly Downloads cleanup](usecases/scheduled-automations/weekly-downloads-folder-cleanup.md) | messy folder → review dir + `undo.sh` | App (`/automation`) | [`setup-sample.sh`](examples/weekly-downloads-folder-cleanup/) |
 
----
+## How to add yours
 
-## Categories
-
-### Files & Docs
-- [Turn a Folder of PDF Invoices into an Expense Spreadsheet](usecases/files-and-docs/receipts-folder-to-expense-spreadsheet.md) — extract vendors, dates, currencies, and flag duplicate invoices into a clean workbook.
-
-### Scheduled Automations
-- [Clean Up Your Downloads Folder Every Week, with Undo](usecases/scheduled-automations/weekly-downloads-folder-cleanup.md) — move old installers and exact duplicates to a review folder with a generated rollback script.
-
-### Content & Visuals
-- [Turn a CSV File into an Interactive HTML Dashboard](usecases/content-and-visuals/csv-to-interactive-html-dashboard.md) — build a standalone offline HTML dashboard with live filters, charts, and script-verified totals.
-- [Turn a Screen Recording into a Step-by-Step Guide with Screenshots](usecases/content-and-visuals/screen-recording-to-step-by-step-guide.md) — extract exact UI transition frames with `ffmpeg` and write a clean walkthrough.
-
----
-
-## Quality Rules
-
-Every workflow in this repository follows strict rules (enforced in CI):
-- **No ChatGPT-2023 fluff** — if pasting text into an ordinary chat works just as well, it does not belong here.
-- **Synthetic samples included** — every recipe runs on bundled fixtures in [`examples/`](examples/) or public URLs.
-- **Verified output, no fake benchmarks** — real command output and honest caveats only.
-
-Want to share a workflow you actually run? See [CONTRIBUTING.md](CONTRIBUTING.md) (takes ~2 minutes).
+Got a workflow you actually run in Antigravity? Drop a synthetic sample in `examples/<slug>/`, write a short recipe using the 6-section format in [CONTRIBUTING.md](CONTRIBUTING.md), and open a PR. CI checks links and structure automatically.
