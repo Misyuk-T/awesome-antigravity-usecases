@@ -1,0 +1,42 @@
+name: Check Links and Recipe Structure
+
+on:
+  pull_request:
+    branches: [main]
+  push:
+    branches: [main]
+  schedule:
+    - cron: "0 9 * * 1"
+  workflow_dispatch:
+
+jobs:
+  lychee:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Check Markdown links
+        uses: lycheeverse/lychee-action@v2
+        with:
+          args: --verbose --no-progress '**/*.md'
+          fail: true
+
+  recipe-structure:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Verify every recipe has required sections
+        run: |
+          python3 - <<'PY'
+          import pathlib, sys
+          required = ["## 1. Result", "## 2. You need", "## 3. Prompt", "## 4. Verify it", "## 5. Limits and safety", "## 6. Make it yours"]
+          errors = []
+          for md in sorted(pathlib.Path("usecases").rglob("*.md")):
+              text = md.read_text(encoding="utf-8")
+              for h in required:
+                  if h not in text:
+                      errors.append(f"{md}: missing section '{h}'")
+          if errors:
+              print("\n".join(errors))
+              sys.exit(1)
+          print("All recipes match the required 6-section template.")
+          PY
