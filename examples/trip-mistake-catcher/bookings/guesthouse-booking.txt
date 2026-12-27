@@ -1,0 +1,13 @@
+SYNTHETIC SAMPLE — no valid reservation
+From: Pátio da Lua Guesthouse <hello@patiodalua.example>
+Subject: Your room in Alfama, May 14–19
+
+Guest: Alex Morgan
+Booking reference: SAMPLE-STAY
+Room: Small double, one guest
+Address: Travessa do Pátio 8, Alfama, Lisboa (fictional)
+Check-in date: Thursday, May 14, 2026
+Checkout: Tuesday, May 19, 2026 by 11:00
+Front desk check-in: 15:00–22:00 Lisbon local time
+
+The front desk closes at 22:00. Please reply before your travel day if you need to arrive later. We need to confirm any late check-in by email before you travel. This booking does not include self check-in.

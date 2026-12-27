@@ -1,0 +1,5 @@
+Channel: ExtractionNotes
+Video: Blind Tasting 40 Shots — What Actually Changed Flavor (https://youtu.be/example-science)
+[02:18] In blind triangle tests, WDT beat tapping only on conical grinders; on 64mm flat burrs tasters couldn't tell them apart.
+[05:40] Bottom paper filters raised extraction yield by ~1.2% consistently, though 4 of 10 tasters preferred the heavier texture without paper.
+[09:10] Water chemistry (40–60 ppm alkalinity) mattered more than any puck-prep gadget.

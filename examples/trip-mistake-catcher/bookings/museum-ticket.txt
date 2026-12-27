@@ -1,0 +1,12 @@
+SYNTHETIC SAMPLE — no valid ticket
+From: City Ticket Desk <orders@cityticketdesk.example>
+Subject: National Tile Museum ticket — Monday, May 18
+
+Order: SAMPLE-TILES
+Venue: National Tile Museum (Museu Nacional do Azulejo)
+Address: Rua da Madre de Deus 4, Lisboa
+Booked entry: Monday, May 18, 2026 at 11:00 (Lisbon local time)
+Admission: One adult
+
+Venue note: Regular hours are Tuesday–Sunday, 10:00–18:00. Closed Mondays.
+For a change of date or a refund, contact the ticket desk that issued your order.

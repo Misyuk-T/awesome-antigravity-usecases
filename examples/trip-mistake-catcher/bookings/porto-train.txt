@@ -1,0 +1,13 @@
+SYNTHETIC SAMPLE — no valid ticket
+From: Rail Ticket Desk <tickets@rail-desk.example>
+Subject: Your Intercidades ticket to Porto
+
+Passenger: Alex Morgan
+Booking reference: SAMPLE-RAIL
+Service: Intercidades to Porto
+Departure: Tuesday, May 19, 2026 at 08:39 — Lisboa-Oriente
+Arrival: Tuesday, May 19, 2026 at 11:39 — Porto-Campanhã
+Times: Portugal mainland local time
+Seat: Coach 4, seat 32
+
+Traveler’s note: “Walk down to Santa Apolónia after checkout. Train’s at 08:39.”
