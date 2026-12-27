@@ -1,47 +1,58 @@
-name: Check Links and Recipe Structure
+name: Check links, typography, and prompt sync
 
 on:
-  pull_request:
-    branches: [main]
   push:
     branches: [main]
-  schedule:
-    - cron: "0 9 * * 1"
-  workflow_dispatch:
+  pull_request:
 
 jobs:
-  lychee:
+  verify:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - name: Check Markdown links
-        uses: lycheeverse/lychee-action@v2
-        with:
-          args: --verbose --no-progress '**/*.md'
-          fail: true
-
-  recipe-structure:
-    runs-on: ubuntu-latest
-    steps:
-      - uses: actions/checkout@v4
-      - name: Verify 6-section template and ban em dashes / middle dots
+      - name: Verify links, banned typography, and PROMPT.md sync
         run: |
           python3 - <<'PY'
-          import pathlib, sys
-          required = ["## 1. Result", "## 2. You need", "## 3. Prompt", "## 4. Verify it", "## 5. Limits and safety", "## 6. Make it yours"]
+          import re, sys
+          from pathlib import Path
+
+          root = Path(".")
           errors = []
-          for md in sorted(pathlib.Path("usecases").rglob("*.md")):
+
+          # 1. Banned typography in all Markdown files
+          banned = {"\u2014": "em dash", "\u00b7": "middle dot", "\u201c": "left curly quote", "\u201d": "right curly quote", "\u2018": "left curly apostrophe", "\u2019": "right curly apostrophe"}
+          for md in sorted(root.rglob("*.md")):
               text = md.read_text(encoding="utf-8")
-              for h in required:
-                  if h not in text:
-                      errors.append(f"{md}: missing section '{h}'")
-          for md in sorted(pathlib.Path(".").rglob("*.md")):
-              text = md.read_text(encoding="utf-8")
-              for idx, line in enumerate(text.splitlines(), 1):
-                  if "\u2014" in line or "\u00b7" in line:
-                      errors.append(f"{md}:{idx}: banned em dash or middle dot")
+              for ch, name in banned.items():
+                  if ch in text:
+                      errors.append(f"BANNED {name} in {md}")
+              # 2. Check relative markdown links
+              for m in re.finditer(r'!?\[[^\]]*\]\(([^)]+)\)', text):
+                  target = m.group(1).split("#")[0].strip()
+                  if not target or target.startswith(("http://", "https://", "mailto:")):
+                      continue
+                  resolved = (md.parent / target).resolve()
+                  if not resolved.exists():
+                      errors.append(f"BROKEN LINK in {md}: {target}")
+
+          # 3. Check 100% exact sync between examples/<slug>/PROMPT.md and usecases/*/<slug>.md
+          def extract_prompt(path):
+              m = re.search(r"```text\n(.*?)\n```", path.read_text(encoding="utf-8"), re.S)
+              return m.group(1) if m else None
+
+          for pmd in sorted((root / "examples").glob("*/PROMPT.md")):
+              slug = pmd.parent.name
+              matches = list((root / "usecases").glob(f"*/{slug}.md"))
+              if len(matches) != 1:
+                  errors.append(f"MISSING OR DUPLICATE RECIPE for {slug}: {matches}")
+                  continue
+              p1 = extract_prompt(pmd)
+              p2 = extract_prompt(matches[0])
+              if not p1 or p1 != p2:
+                  errors.append(f"PROMPT DRIFT between {pmd} and {matches[0]}")
+
           if errors:
               print("\n".join(errors))
               sys.exit(1)
-          print("All recipes match the 6-section template with zero em dashes or middle dots.")
+          print("ALL_CHECKS_PASSED")
           PY

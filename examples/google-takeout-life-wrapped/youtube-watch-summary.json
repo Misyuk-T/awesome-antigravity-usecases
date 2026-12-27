@@ -1,0 +1,47 @@
+[
+  {
+    "month": "2026-02",
+    "topic": "Deep-sea submersibles",
+    "opens": 18,
+    "sample_titles": [
+      "How deep-sea pressure hulls survive 4,000 meters",
+      "Inside a research bathyscaphe dive"
+    ]
+  },
+  {
+    "month": "2026-05",
+    "topic": "Sourdough fermentation",
+    "opens": 16,
+    "sample_titles": [
+      "Hydration math for country loaves",
+      "Fixing gummy crumb in cold-proofed dough"
+    ]
+  },
+  {
+    "month": "2026-08",
+    "topic": "Split mechanical keyboards",
+    "opens": 18,
+    "sample_titles": [
+      "Building a 36-key column-staggered board",
+      "Comparing silent tactile switches on tape"
+    ]
+  },
+  {
+    "month": "2026-11",
+    "topic": "Manual espresso dialing",
+    "opens": 15,
+    "sample_titles": [
+      "Why light roasts channel at 9 bars",
+      "Lever espresso pressure profiles explained"
+    ]
+  },
+  {
+    "month": "2026-12",
+    "topic": "Other one-off opens",
+    "opens": 8,
+    "sample_titles": [
+      "Evening news recap",
+      "Winter tire test 2026"
+    ]
+  }
+]

@@ -1,6 +1,0 @@
-Channel: CounterBarista
-Video: Stop Overcomplicating Home Espresso (https://youtu.be/example-counter)
-[00:55] WDT needles are mostly ritual on modern flat-burr grinders. A firm vertical tap settles the bed just as well in 1 second.
-[03:30] Pre-infusion helps light roasts, agreed — 6 to 10 seconds at low pressure saves sour shots.
-[06:15] Paper filters on the bottom of the basket are the cheapest upgrade in espresso: higher extraction, cleaner cup.
-[09:40] Always spritz beans once with RDT water to kill static retention.

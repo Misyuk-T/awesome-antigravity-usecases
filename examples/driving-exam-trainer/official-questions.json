@@ -1,0 +1,114 @@
+[
+  {
+    "id": "Q01",
+    "topic": "Right of way",
+    "question": "You arrive at an uncontrolled four-way intersection at the same time as a car on your right. Who goes first?",
+    "options": [
+      "The car on your right",
+      "The car traveling faster",
+      "The larger vehicle",
+      "Whoever flashes headlights first"
+    ],
+    "correct_index": 0,
+    "explanation": "At an uncontrolled intersection, you yield to the vehicle on your right unless signs or signals say otherwise.",
+    "source_ref": "Public Road Rules Handbook, Section 4.2"
+  },
+  {
+    "id": "Q02",
+    "topic": "Roundabouts",
+    "question": "Before entering a multi-lane roundabout, whom must you yield to?",
+    "options": [
+      "Only vehicles entering from your right",
+      "Traffic already circulating inside the roundabout",
+      "Only buses and trucks",
+      "Nobody, entering traffic has priority"
+    ],
+    "correct_index": 1,
+    "explanation": "Vehicles already inside the roundabout have priority over traffic waiting to enter.",
+    "source_ref": "Public Road Rules Handbook, Section 4.7"
+  },
+  {
+    "id": "Q03",
+    "topic": "Stopping distance",
+    "question": "On a wet road, how does your braking distance compare to a dry road at the same speed?",
+    "options": [
+      "It stays roughly the same",
+      "It is about half as long",
+      "It can be up to twice as long",
+      "It only changes above 100 km/h"
+    ],
+    "correct_index": 2,
+    "explanation": "Water reduces tire grip and can roughly double your stopping distance, so you need a larger following gap.",
+    "source_ref": "Public Road Rules Handbook, Section 6.1"
+  },
+  {
+    "id": "Q04",
+    "topic": "Road signs",
+    "question": "What does an octagonal red sign require you to do when the intersection looks completely empty?",
+    "options": [
+      "Slow down to 10 km/h and roll through",
+      "Come to a complete stop before the stop line or crosswalk",
+      "Honk once and continue",
+      "Stop only if pedestrians are nearby"
+    ],
+    "correct_index": 1,
+    "explanation": "A STOP sign always requires a full wheel stop before the stop line, even on an empty road.",
+    "source_ref": "Public Road Rules Handbook, Section 2.1"
+  },
+  {
+    "id": "Q05",
+    "topic": "Night driving",
+    "question": "When an oncoming vehicle approaches at night with high beams on, what should you do?",
+    "options": [
+      "Turn on your own high beams to warn them",
+      "Look slightly toward the right edge of your lane and slow down",
+      "Close one eye until they pass",
+      "Move into the center of the road"
+    ],
+    "correct_index": 1,
+    "explanation": "Glancing toward the right lane edge preserves your night vision while keeping you centered in your lane.",
+    "source_ref": "Public Road Rules Handbook, Section 7.3"
+  },
+  {
+    "id": "Q06",
+    "topic": "Pedestrians",
+    "question": "A car in the lane next to you stops before an unmarked crosswalk. What must you do?",
+    "options": [
+      "Pass carefully without slowing down",
+      "Slow down and be ready to stop because a pedestrian may be hidden",
+      "Sound the horn and accelerate past",
+      "Change into the lane behind them only if traffic is heavy"
+    ],
+    "correct_index": 1,
+    "explanation": "A stopped vehicle at a crosswalk often hides a crossing pedestrian from your view.",
+    "source_ref": "Public Road Rules Handbook, Section 5.4"
+  },
+  {
+    "id": "Q07",
+    "topic": "Emergency vehicles",
+    "question": "An ambulance with flashing lights and siren approaches from behind on a two-lane road. What is the safest response?",
+    "options": [
+      "Stop immediately in the middle of the lane",
+      "Speed up to stay ahead of it",
+      "Signal, pull safely to the right edge, and stop if needed",
+      "Turn on hazard lights and keep driving normally"
+    ],
+    "correct_index": 2,
+    "explanation": "Pulling predictably to the right clears a corridor without blocking the lane.",
+    "source_ref": "Public Road Rules Handbook, Section 8.2"
+  },
+  {
+    "id": "Q08",
+    "topic": "Following distance",
+    "question": "In dry daylight conditions, what is the minimum safe following gap behind the car ahead?",
+    "options": [
+      "At least 1 second",
+      "At least 2 to 3 seconds",
+      "One car length regardless of speed",
+      "Half a second in city traffic"
+    ],
+    "correct_index": 1,
+    "explanation": "A 2 to 3 second rule scales automatically with speed and leaves reaction time if the car ahead brakes hard.",
+    "source_ref": "Public Road Rules Handbook, Section 6.3"
+  }
+]

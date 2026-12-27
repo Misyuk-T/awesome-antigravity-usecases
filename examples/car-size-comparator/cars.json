@@ -1,0 +1,44 @@
+[
+  {
+    "id": "vw-golf-8",
+    "name": "2024 Volkswagen Golf Mk8",
+    "body_style": "Hatchback",
+    "length_mm": 4284,
+    "width_body_mm": 1789,
+    "width_mirrors_mm": 2073,
+    "height_mm": 1491,
+    "wheelbase_mm": 2619,
+    "ground_clearance_mm": 142,
+    "turning_circle_m": 10.9,
+    "color": "#2563eb",
+    "width_mirrors_folded_mm": 1860
+  },
+  {
+    "id": "toyota-rav4-hybrid",
+    "name": "2024 Toyota RAV4 Hybrid",
+    "body_style": "Compact SUV",
+    "length_mm": 4600,
+    "width_body_mm": 1855,
+    "width_mirrors_mm": 2140,
+    "height_mm": 1685,
+    "wheelbase_mm": 2690,
+    "ground_clearance_mm": 190,
+    "turning_circle_m": 11.4,
+    "color": "#d97706",
+    "width_mirrors_folded_mm": 1915
+  },
+  {
+    "id": "tesla-model-y",
+    "name": "2024 Tesla Model Y",
+    "body_style": "Electric Crossover",
+    "length_mm": 4751,
+    "width_body_mm": 1921,
+    "width_mirrors_mm": 2129,
+    "height_mm": 1624,
+    "wheelbase_mm": 2890,
+    "ground_clearance_mm": 167,
+    "turning_circle_m": 12.1,
+    "color": "#059669",
+    "width_mirrors_folded_mm": 1978
+  }
+]

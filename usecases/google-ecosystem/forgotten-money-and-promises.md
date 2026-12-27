@@ -1,71 +1,43 @@
-# Find the money and promises you forgot in Gmail
+# Forgotten Money and Unkept Promises
 
-> Scan your inbox and Sent folder for expiring flight credits, unreceived refunds, and "I'll send it tomorrow" promises you never kept, and draft the follow-ups without auto-sending a single email.
+Scan a folder of Inbox and Sent emails for two quiet leaks: money sitting on the table (expiring airline vouchers, refunds promised more than 7 days ago with no confirmation) and commitments you made in Sent mail ('I will send this tomorrow') that never got a follow-up. It filters out promo newsletters and already-fulfilled promises, then writes short, polite draft replies in a local Markdown file.
 
-**Surface:** App, CLI | **Fixture verified:** 2026-12-27, macOS *(sample emails and totals verified locally)*
+## Why it is worth running
 
-## 1. Result
+Most people lose hundreds of dollars a year to forgotten vouchers and leave small promises dangling in Sent mail. Keeping the output strictly in a local draft file gives you full control before anything ever touches your live mailbox.
 
-Expected result for the six synthetic Alex Reyes emails (`examples/forgotten-money-and-promises/`, treating `2026-12-27` as today and skipping `README.md`): isolates the real money and unkept promises while ignoring promos and already-completed threads:
+## Copy-paste prompt
 
-```text
-Files scanned:     6 (01 through 06, skipping README.md)
-Money to recover:  2 items ($225.00 total)
-  • $140.00, Airline flight credit expiring in 12 days (01-airline-voucher.txt)
-  •  $85.00, Refund promised "within 5 business days" 23 days ago, no confirmation (02-promised-refund.txt)
-Unkept promises:   1
-  • Jordan, "I'll send the updated quote tomorrow" with no follow-up (03-sent-ill-send-contract.txt)
-Ignored cleanly:
-  • Sam PDF promise (fulfilled same evening in 05-sent-followup-done.txt)
-  • "$500 credit" newsletter promo (requires $2,000 spend, 06-newsletter-noise.txt)
-Drafts written:    output/followups.md (3 short draft replies; 0 emails sent)
-```
+Open the `examples/forgotten-money-and-promises` folder as your workspace in Google Antigravity, then paste the prompt below. To use your own files, open your own folder and edit the Input line (and any line marked Sample).
 
-## 2. You need
-
-- Sample inbox: [`examples/forgotten-money-and-promises/`](../../examples/forgotten-money-and-promises/)
-- No accounts needed for the sample
-
-<details>
-<summary>Connecting your real Gmail (read-only)</summary>
-
-1. Connect the Gmail plugin/MCP in Antigravity with read-only scopes (or export a recent `mbox` slice via Google Takeout).
-2. Restrict the search window to the last 90–180 days on your first run so you don't drown in old threads.
-3. Never grant unattended send permissions, always review drafts yourself before sending.
-
-</details>
-
-## 3. Prompt
+Also saved standalone in [examples/forgotten-money-and-promises/PROMPT.md](../../examples/forgotten-money-and-promises/PROMPT.md).
 
 ```text
-Goal: Audit an email folder for forgotten money (expiring credits, unreceived refunds) and unkept promises in Sent mail, then write short follow-up drafts.
-Input: ./examples/forgotten-money-and-promises/*.txt (skip README.md; treat 2026-12-27 as today)
-Output: ./output/followups.md
+Goal: Audit a folder of Inbox and Sent emails for expiring credits, stalled refunds, and unkept promises, then write short local follow-up drafts.
+Input: Every .txt file in this folder. Ignore README.md and PROMPT.md. Do not modify any input file.
+Sample: Treat 2026-12-27 as today's date for this sample. For your own emails, use today's real date.
+Output: ./output/followups.md (local Markdown file only).
 
 Rules:
-- Flag expiring vouchers/credits and refunds promised more than 7 days ago with no confirmation email.
-- Flag Sent emails containing unfulfilled commitments ("I'll send", "tomorrow", "tonight") ONLY if no later Sent email in the folder actually fulfilled the promise.
-- Ignore marketing newsletters and conditional promo discounts (e.g. "$500 credit on orders over $2,000").
-- Write short, polite draft replies in ./output/followups.md. NEVER send emails automatically.
+- Flag vouchers or credits expiring within 30 days and refunds promised more than 7 days ago with no confirmation email in the folder.
+- Flag Sent emails containing a promise ("I'll send", "tomorrow", "tonight") only if no later Sent email in the folder fulfills that promise.
+- Ignore marketing newsletters and conditional promo discounts (for example "$500 credit on orders over $2,000").
+- Cite the exact source filename and dollar amount (if any) for every flagged item.
+- Write a short, polite draft reply for each actionable human recipient. If the sender is a no-reply address, write a brief self-reminder with the booking/voucher reference instead of a reply draft.
+- Never send emails, never modify mailbox state, and never create live drafts inside Gmail automatically.
 
 Check:
-Print counts for money items (with exact dollar total), unkept promises, fulfilled promises skipped, and promo emails ignored.
+Print counts for money items (with exact dollar total), unkept promises, fulfilled promises skipped, promo emails ignored, draft replies written, and self-reminders written.
 ```
 
-## 4. Verify it
+## Try it on the sample
 
-1. Confirm total recoverable money is exactly `$225.00` (`$140` voucher + `$85` refund), and the `$500` newsletter promo is NOT included.
-2. Confirm Jordan's quote appears under unkept promises while Sam's PDF does NOT (fulfilled in `05-sent-followup-done.txt`).
-3. Confirm each item in `output/followups.md` cites the exact source filename.
+Sample folder: [examples/forgotten-money-and-promises/](../../examples/forgotten-money-and-promises/)
 
-## 5. Limits and safety
+- Flags $140 expiring voucher (reminder only since sender is no-reply) + $85 unconfirmed refund ($225 total) and 1 unkept contract quote promise
+- Skips the fulfilled book recommendation (04 + 05) and ignores the conditional $500 promo newsletter (06)
+- Writes 2 draft replies + 1 self-reminder in ./output/followups.md with exact source filenames and 0 emails sent
 
-- **What to watch for:** Marketing emails phrased as "Your $500 credit is waiting!" can get misclassified as refundable money unless conditional spend promos are explicitly rejected.
-- An email thread alone cannot prove a card refund never hit your bank account, always check your card statement before sending a refund follow-up.
-- Undo is trivial: delete `./output/followups.md`.
+## Use it on your own data
 
-## 6. Make it yours
-
-- Add a search for annual subscriptions renewing in the next 30 days ("your trial ends", "upcoming charge").
-- Group unkept promises by urgency so work clients appear above casual friend threads.
-- Run once a quarter on the last 90 days of Gmail to catch forgotten deposits and warranty claims.
+Export a month of Inbox and Sent emails (or connect a read-only Gmail tool), remove the Sample date line so the agent uses today's date, and keep the strict drafts-only rule so nothing is ever sent automatically.

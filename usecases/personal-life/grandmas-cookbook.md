@@ -1,57 +1,44 @@
-# Turn faded vintage recipe cards into a printable family book
+# Grandma's Handwritten Cookbook
 
-> Feed Antigravity scans or phone photos of old family recipe cards and get a clean, printable side-by-side book that keeps the original card next to the typed text, and flags faded numbers instead of guessing.
+Feed Antigravity a folder of photographed handwritten family recipe cards. It generates a print-ready HTML book with the original untouched card photo on the left page and a clean, verbatim typed transcription on the right page. Whenever a digit or word is faded or smudged, it refuses to hallucinate an amount and inserts a bright [faded, check original] marker for a family member to verify.
 
-**Surface:** App, CLI | **Fixture verified:** 2026-12-27, macOS *(real Wikimedia Commons vintage scan + side-by-side book layout)*
+![Grandma's Cookbook side-by-side spread preview](../../assets/grandmas-cookbook-preview.png)
 
-## 1. Result
+*Scan by SJGW on [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Pound_cake_recipe_card_-_Handwritten_2024-05-21_103943_page_1.jpg), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) (not covered by this repo's MIT license).*
 
-![Real vintage Pound Cake recipe card beside the clean typed cookbook page with faded flour quantity flagged](../../assets/grandmas-cookbook-preview.png)
+## Why it is worth running
 
-Expected result for the real vintage scan (`examples/grandmas-cookbook/01-pound-cake-b-tate.jpg`): produces `output/cookbook.html` (ready to print or save as PDF) with the original card beside the transcription and the naturally faded flour amount explicitly flagged:
+Standard OCR silently guesses smeared numbers (turning 3 cups of flour into 8 cups) and strips away personal notes. Keeping the original scan beside the typed text and flagging uncertain spots turns a messy shoebox of cards into a real family heirloom.
 
-```text
-Cards processed: 1 (01-pound-cake-b-tate.jpg, "POUND CAKE", B. Tate)
-Readable fields: 1 lb. pure butter, 1 lb XXX sugar, 6 large eggs (3 at a time),
-                 1/3 c pineapple juice, 350° oven for 1 hour
-Flagged faded:   1 -> "[faded, check original] c flour"
-```
+## Copy-paste prompt
 
-## 2. You need
+Open the `examples/grandmas-cookbook` folder as your workspace in Google Antigravity, then paste the prompt below. To use your own files, open your own folder and edit the Input line (and any line marked Sample).
 
-- Sample vintage card: [`examples/grandmas-cookbook/01-pound-cake-b-tate.jpg`](../../examples/grandmas-cookbook/01-pound-cake-b-tate.jpg) (real scan from Wikimedia Commons, CC BY-SA 4.0)
-- Any modern browser to print or export `output/cookbook.html` to PDF
-
-## 3. Prompt
+Also saved standalone in [examples/grandmas-cookbook/PROMPT.md](../../examples/grandmas-cookbook/PROMPT.md).
 
 ```text
-Goal: Transcribe scanned or photographed vintage family recipe cards into a printable side-by-side book.
-Input: ./examples/grandmas-cookbook/*.jpg
-Output: ./output/cookbook.html (print-ready with @media print page breaks, one recipe per spread)
+Goal: Transcribe photographed or scanned handwritten family recipe cards into a printable side-by-side HTML book.
+Input: Every .jpg, .jpeg, .png, and .heic image in this folder (convert .heic copies to .jpg inside ./output). Ignore README.md and PROMPT.md. Do not modify any input image.
+Output: ./output/cookbook.html (single print-ready HTML file with @media print page breaks, one recipe per two-page spread, no external assets).
 
 Rules:
-- Place the original card image on the left page and the clean typed recipe (ingredients, steps, author/notes) on the right page.
-- Preserve personal wording verbatim ("1 lb XXX sugar", "6 large eggs, 3 at a time").
-- NEVER guess faded, smudged, or illegible numbers or words. Mark them visibly as [faded, check original] instead of inventing an amount.
-- Never modify the original image files.
+- Place the original untouched card image on the left page and the clean typed transcription (title, author, ingredients, method, notes) on the right page.
+- Keep the author's personal wording, abbreviations, and side notes verbatim without rewriting or shortening steps.
+- Whenever a number, unit, or word is faded, smudged, or illegible, write [faded, check original] in its place. Never guess an amount from similar recipes.
+- Style every [faded, check original] marker so it stands out clearly on screen and on printed paper.
 
 Check:
-List every card processed and every [faded, check original] marker so a family member can review only the uncertain spots.
+List every card filename processed, any file skipped or unreadable, and every [faded, check original] marker with the line where it appears so a family member can review only the uncertain spots.
 ```
 
-## 4. Verify it
+## Try it on the sample
 
-1. Confirm oven temperature (`350°`), bake time (`1 hour`), and original ingredient phrasing match the vintage card verbatim.
-2. Confirm the faded flour amount is marked `[faded, check original]` instead of silently guessing "2 c flour" or "3 c flour".
-3. Hit Cmd+P / Ctrl+P in the browser to verify the print layout keeps each card + recipe together on one spread.
+Sample folder: [examples/grandmas-cookbook/](../../examples/grandmas-cookbook/)
 
-## 5. Limits and safety
+- Places the untouched scan on the left and verbatim typed recipe on the right (including 'shake out loose flour')
+- Flags the faded flour quantity visibly as [faded, check original] instead of guessing
+- Prints a review list of every card and every flagged marker
 
-- **What to watch for:** Without an explicit "never guess" rule, vision models tend to invent a plausible baking quantity right over a faded digit. Flagging `[faded, check original]` forces a human to double-check the scan.
-- Cursive or heavily faded ink from 1950s–1970s cards can still misread similar letters; keeping the original scan beside the text lets relatives spot mistakes in seconds.
+## Use it on your own data
 
-## 6. Make it yours
-
-- Add a family-story caption under each card ("Grandma baked this every autumn").
-- Convert old cup/pound measurements into grams in a separate column without altering the original wording.
-- Combine with Google Drive scans so relatives can drop new phone photos into a shared folder and rebuild the PDF before holidays.
+Drop photos of your own handwritten recipe cards (.jpg, .png, .heic) into a local folder and run the exact same prompt. Open the resulting HTML in Chrome and press Print -> Save as PDF to print a physical family book.

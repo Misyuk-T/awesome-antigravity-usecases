@@ -1,0 +1,51 @@
+[
+  {
+    "month": "2026-01",
+    "artist": "Khruangbin",
+    "track": "Time (You and I)",
+    "plays": 28,
+    "peak_hour": 22
+  },
+  {
+    "month": "2026-02",
+    "artist": "Nils Frahm",
+    "track": "Says",
+    "plays": 34,
+    "peak_hour": 23
+  },
+  {
+    "month": "2026-04",
+    "artist": "DakhaBrakha",
+    "track": "Vesna",
+    "plays": 19,
+    "peak_hour": 9
+  },
+  {
+    "month": "2026-05",
+    "artist": "Mariza",
+    "track": "O Gente da Minha Terra",
+    "plays": 22,
+    "peak_hour": 19
+  },
+  {
+    "month": "2026-07",
+    "artist": "Tycho",
+    "track": "Awake",
+    "plays": 31,
+    "peak_hour": 8
+  },
+  {
+    "month": "2026-09",
+    "artist": "Four Tet",
+    "track": "Two Thousand and Seventeen",
+    "plays": 26,
+    "peak_hour": 21
+  },
+  {
+    "month": "2026-11",
+    "artist": "Nils Frahm",
+    "track": "All Melody",
+    "plays": 29,
+    "peak_hour": 23
+  }
+]

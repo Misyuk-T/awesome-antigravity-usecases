@@ -1,0 +1,9 @@
+My garage measurements (measured with tape measure)
+Usable interior length: 4900 mm
+Garage door frame opening width: 2250 mm
+Interior wall-to-wall width: 2560 mm
+Ceiling clearance under open door: 2050 mm
+
+Notes:
+- I need at least 150 mm total mirror clearance through the door frame (75 mm per side).
+- Once parked inside, I need at least 550 mm on the driver side to open the door without hitting the brick wall (assuming 150 mm gap on the passenger side).

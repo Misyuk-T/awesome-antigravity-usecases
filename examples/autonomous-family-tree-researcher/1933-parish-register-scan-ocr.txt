@@ -1,0 +1,9 @@
+SYNTHETIC SAMPLE (simulated cursive parish register scan)
+Source archive: Open Parish Register, Kremenchuk District, Book 14, Entry 88 (digitized scan, cursive ink)
+Scanned by autonomous agent while user was away
+
+Transcription notes:
+- Surname: Kovalenko
+- Child: Petro (son of Stepan Kovalenko and Mariia Kovalenko, nee Bondar)
+- Baptism entry date: April 1933 (birth year ink smudged between 1932 and 1933, margin note reads "born winter 1932/33")
+- Confidence: medium on birth year due to faded cursive digit; cross-check against 1974 passport extract (1932) and 1968 aunt letter (1931)

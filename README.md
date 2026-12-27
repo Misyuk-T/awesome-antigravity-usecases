@@ -1,75 +1,88 @@
-# Weirdly useful things you can do with Google Antigravity
+# Awesome Antigravity Use Cases
 
-A small collection of workflows where Google Antigravity digs through your local folders, Google Takeout exports, Gmail threads, YouTube history, and photos to build something worth showing a friend.
+Real, personal, non-boring things you can hand to Google Antigravity and let it build or research while you step away. Every recipe includes a self-contained sample folder, a standalone copy-paste prompt, and clear verification rules.
 
-Every recipe ships with synthetic sample files and a ready-to-copy `PROMPT.md` inside [`examples/`](examples/), so you can try it without connecting personal accounts.
+Note on samples: 6 of the 7 sample folders use synthetic fixtures. Grandma's Handwritten Cookbook uses a real vintage card scan by SJGW on [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Pound_cake_recipe_card_-_Handwritten_2024-05-21_103943_page_1.jpg), licensed under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) (not covered by this repo's MIT license).
 
-## Recipes at a glance
+## All recipes at a glance
 
-| Recipe | What goes in and comes out | Try it |
-|---|---|---|
-| [Family tree from a shoebox](usecases/google-ecosystem/family-tree-from-a-shoebox.md) | Messy letters, passport notes, and photo captions into a clickable family tree with source quotes and flagged date conflicts | [Sample + prompt](examples/family-tree-from-a-shoebox/) |
-| [YouTube rabbit holes](usecases/google-ecosystem/youtube-rabbit-holes.md) | Google Takeout `watch-history.json` into a 12-month chart of your sudden obsessions | [Sample + prompt](examples/youtube-rabbit-holes/) |
-| [Trip mistake catcher](usecases/google-ecosystem/trip-mistake-catcher.md) | Gmail flight, hotel, and train bookings plus saved Maps pins into a pre-flight clash check | [Sample + prompt](examples/trip-mistake-catcher/) |
-| [Grandma's cookbook](usecases/personal-life/grandmas-cookbook.md) | Scans of faded vintage recipe cards into a printable side-by-side book that flags unreadable digits | [Sample + prompt](examples/grandmas-cookbook/) |
-| [Forgotten money & promises](usecases/google-ecosystem/forgotten-money-and-promises.md) | Inbox and Sent emails into a list of expiring credits, missing refunds, and unkept promises (drafts only) | [Sample + prompt](examples/forgotten-money-and-promises/) |
-| [YouTube argument map](usecases/google-ecosystem/youtube-argument-map.md) | Competing YouTube transcripts into an agree vs. disagree matrix with timestamps | [Sample + prompt](examples/youtube-argument-map/) |
+| Recipe | Input -> Output | Try it |
+| --- | --- | --- |
+| [Autonomous Family Tree Researcher](usecases/google-ecosystem/autonomous-family-tree-researcher.md) | Handwritten parish scans, letters, and public archives -> clickable offline family tree with source citations and conflict badges | [Sample](examples/autonomous-family-tree-researcher/) / [Prompt](examples/autonomous-family-tree-researcher/PROMPT.md) |
+| [Google Takeout Life Wrapped](usecases/google-ecosystem/google-takeout-life-wrapped.md) | Location Timeline, YouTube Music, Watch History, Photos EXIF, and Search -> one offline Spotify-Wrapped style year in review | [Sample](examples/google-takeout-life-wrapped/) / [Prompt](examples/google-takeout-life-wrapped/PROMPT.md) |
+| [Personal Driving Exam Trainer](usecases/personal-life/driving-exam-trainer.md) | Public government driving-test questions -> offline HTML quiz app with mistake tracking and spaced repetition | [Sample](examples/driving-exam-trainer/) / [Prompt](examples/driving-exam-trainer/PROMPT.md) |
+| [Car Size and Garage Fit Comparator](usecases/personal-life/car-size-comparator.md) | Exterior dimensions of 2 to 3 cars + tape-measured garage -> scaled SVG silhouette overlay and door-clearance verdict | [Sample](examples/car-size-comparator/) / [Prompt](examples/car-size-comparator/PROMPT.md) |
+| [Trip Mistake Catcher](usecases/google-ecosystem/trip-mistake-catcher.md) | Flight, hotel, museum, train emails + saved Maps pins -> catches booking clashes before departure and builds a phone-friendly plan | [Sample](examples/trip-mistake-catcher/) / [Prompt](examples/trip-mistake-catcher/PROMPT.md) |
+| [Grandma's Handwritten Cookbook](usecases/personal-life/grandmas-cookbook.md) | Photographed vintage recipe cards -> print-ready side-by-side book with verbatim wording and explicit [faded, check original] flags | [Sample](examples/grandmas-cookbook/) / [Prompt](examples/grandmas-cookbook/PROMPT.md) |
+| [Forgotten Money and Unkept Promises](usecases/google-ecosystem/forgotten-money-and-promises.md) | Inbox and Sent emails -> finds expiring credits, stalled refunds, and unfulfilled promises, then writes local draft follow-ups only | [Sample](examples/forgotten-money-and-promises/) / [Prompt](examples/forgotten-money-and-promises/PROMPT.md) |
 
----
+## Showcase
 
-## 1. Family tree from a shoebox
+### [Autonomous Family Tree Researcher](usecases/google-ecosystem/autonomous-family-tree-researcher.md)
 
-Drop old family letters, passport extracts, photo captions, and forwarded emails into one folder. Antigravity connects the dots into a clickable family tree where every link cites its exact source file, and whenever two documents disagree on a date, both stay visible.
+Let Antigravity work in the background while you go for a walk. It reads messy local family letters, photo captions, and hard-to-read cursive parish register scans, and when you point it at public open-source genealogy archives (such as digitized church books or regional registers), it extracts names, dates, and family links into one clickable offline HTML tree.
 
-![Interactive Kovalenko family tree with smooth pan and Petro's 1931 vs 3 February 1932 conflict](assets/family-tree-demo.gif)
+![Interactive family tree demo](assets/family-tree-demo.gif)
 
-- **Caught in the sample** Aunt Olena's 1968 letter says Petro was born in `1931`, while the 1974 passport extract lists `3 February 1932`. It also links "Mykola and Stefa? Winnipeg, 1956" with "Uncle Mykola's wife was Stefania" while keeping Hanna's son Mykola (born `1958`) separate.
-- [Full recipe](usecases/google-ecosystem/family-tree-from-a-shoebox.md) | [Copy prompt](examples/family-tree-from-a-shoebox/PROMPT.md) | [Sample folder](examples/family-tree-from-a-shoebox/)
+Try it: [Open sample](examples/autonomous-family-tree-researcher/) | [Copy prompt](examples/autonomous-family-tree-researcher/PROMPT.md)
 
----
+### [Google Takeout Life Wrapped](usecases/google-ecosystem/google-takeout-life-wrapped.md)
 
-## 2. YouTube rabbit holes from Google Takeout
+Turn your Google Takeout archive into a personal offline Year in Review. Instead of looking at one flat chart, Antigravity cross-references where you actually walked and traveled (Location Timeline), what you listened to late at night (YouTube Music), which rabbit holes took over each season (YouTube Watch History), where you took the most photos (Photos EXIF), and how your Search curiosity shifted across the year.
 
-Export `watch-history.json` from Google Takeout and map the sudden obsessions you fell into across the year instead of a generic top-10 channel list.
+![Google Takeout 2026 Life Wrapped dashboard preview](assets/google-takeout-life-wrapped.png)
 
-![12-month editorial bar chart showing 4 seasonal YouTube obsessions across 75 sample opens](assets/youtube-rabbit-holes.png)
+Try it: [Open sample](examples/google-takeout-life-wrapped/) | [Copy prompt](examples/google-takeout-life-wrapped/PROMPT.md)
 
-- **Watch out for** Google Takeout only records videos you *opened*, not watch duration. Auto-played Shorts and accidental clicks can inflate a month unless you filter one-off noise.
-- [Full recipe](usecases/google-ecosystem/youtube-rabbit-holes.md) | [Copy prompt](examples/youtube-rabbit-holes/PROMPT.md) | [Sample folder](examples/youtube-rabbit-holes/)
+### [Personal Driving Exam Trainer](usecases/personal-life/driving-exam-trainer.md)
 
----
+Ask Antigravity to take the official public driving-theory question bank for your country or state (DMV, DVSA, or local service center open questions) and build you a clean, zero-ad offline HTML trainer. It quizzes you by topic, explains every wrong answer with the official rule reference, and automatically queues missed questions for spaced-repetition drilling.
 
-## 3. Catch travel mistakes hiding in Gmail bookings
+![Personal Driving Exam Trainer preview](assets/driving-exam-trainer.png)
 
-Point Antigravity at your flight confirmation, hotel booking, train tickets, and saved Google Maps places before you fly. Instead of summarizing each email, it hunts for schedule clashes and fine-print traps.
+Try it: [Open sample](examples/driving-exam-trainer/) | [Copy prompt](examples/driving-exam-trainer/PROMPT.md)
 
-![Lisbon boarding pass and timeline showing 23:40 arrival missing 22:00 check-in, closed Monday museum, and wrong train station](assets/trip-mistake-catcher.png)
+### [Car Size and Garage Fit Comparator](usecases/personal-life/car-size-comparator.md)
 
-- **Caught in the sample** Flight lands at `23:40` while guesthouse check-in closes at `22:00`, a museum is planned for Monday when it's closed, and the Porto train leaves from Lisboa-Oriente instead of Santa Apolónia.
-- [Full recipe](usecases/google-ecosystem/trip-mistake-catcher.md) | [Copy prompt](examples/trip-mistake-catcher/PROMPT.md) | [Sample folder](examples/trip-mistake-catcher/)
+Before buying a car, give Antigravity 2 or 3 candidate models and your tape-measured garage or parking spot dimensions. It draws a true-to-scale SVG side-profile overlay aligned at the front bumper and ground line, then calculates exact mirror clearance through the door frame and how many millimeters you actually have left to open the driver's door inside.
 
----
+![Car Size and Garage Fit Comparator preview](assets/car-size-comparator.png)
 
-## 4. Faded vintage recipe cards to printable book
+Try it: [Open sample](examples/car-size-comparator/) | [Copy prompt](examples/car-size-comparator/PROMPT.md)
 
-Feed it scans or phone photos of faded family recipe cards. It builds a print-ready book that keeps the original scan beside the clean text, preserves personal wording verbatim, and flags faded numbers instead of hallucinating measurements.
+### [Trip Mistake Catcher](usecases/google-ecosystem/trip-mistake-catcher.md)
 
-![Real vintage Pound Cake recipe card beside the clean typed cookbook page](assets/grandmas-cookbook-preview.png)
+Before you fly, Antigravity cross-checks every flight, hotel, museum ticket, train confirmation, and saved map list in one folder. It catches the subtle mistakes that ruin Day 1 (landing after hotel check-in closes, booking a museum on its closed weekday, or walking to the wrong train station) and builds a calm, offline, neighborhood-grouped itinerary.
 
-- **Watch out for** Without an explicit "never guess" rule, vision models tend to invent a plausible baking quantity right over a faded digit. Flagging `[faded, check original]` keeps the recipe honest.
-- [Full recipe](usecases/personal-life/grandmas-cookbook.md) | [Copy prompt](examples/grandmas-cookbook/PROMPT.md) | [Sample folder](examples/grandmas-cookbook/)
+![Lisbon Trip Check preview catching 3 clashes](assets/trip-mistake-catcher.png)
 
----
+Try it: [Open sample](examples/trip-mistake-catcher/) | [Copy prompt](examples/trip-mistake-catcher/PROMPT.md)
 
-<details>
-<summary>Connecting your real Gmail, Drive, or Takeout (privacy notes)</summary>
+### [Grandma's Handwritten Cookbook](usecases/personal-life/grandmas-cookbook.md)
 
-- Use the synthetic samples in `examples/` with cloud-backed agents. For private family, inbox, or Takeout archives, check where your selected model processes files before sharing them, or use a local-only runtime if data must stay on your machine.
-- For your own **YouTube history**, grab `watch-history.json` from [takeout.google.com](https://takeout.google.com/).
-- For live **Gmail or Google Drive** access, connect the Google Workspace plugins/MCP in Antigravity with read-only permissions where possible, and never allow unattended email sending.
+Feed Antigravity a folder of photographed handwritten family recipe cards. It generates a print-ready HTML book with the original untouched card photo on the left page and a clean, verbatim typed transcription on the right page. Whenever a digit or word is faded or smudged, it refuses to hallucinate an amount and inserts a bright [faded, check original] marker for a family member to verify.
 
-</details>
+![Grandma's Cookbook side-by-side spread preview](assets/grandmas-cookbook-preview.png)
 
-## Add a recipe
+Try it: [Open sample](examples/grandmas-cookbook/) | [Copy prompt](examples/grandmas-cookbook/PROMPT.md)
 
-Built a workflow in Antigravity that made you want to text a screenshot to a friend? Drop a small synthetic sample and a `PROMPT.md` in `examples/<slug>/`, follow the 6-section format in [CONTRIBUTING.md](CONTRIBUTING.md), and open a PR.
+### [Forgotten Money and Unkept Promises](usecases/google-ecosystem/forgotten-money-and-promises.md)
+
+Scan a folder of Inbox and Sent emails for two quiet leaks: money sitting on the table (expiring airline vouchers, refunds promised more than 7 days ago with no confirmation) and commitments you made in Sent mail ('I will send this tomorrow') that never got a follow-up. It filters out promo newsletters and already-fulfilled promises, then writes short, polite draft replies in a local Markdown file.
+
+Try it: [Open sample](examples/forgotten-money-and-promises/) | [Copy prompt](examples/forgotten-money-and-promises/PROMPT.md)
+
+## How to run any recipe
+
+1. Clone this repository.
+2. Open the specific `examples/<recipe-name>` folder as your workspace in Google Antigravity.
+3. Open `PROMPT.md` inside that folder, copy the prompt, and paste it into Antigravity.
+4. Once you like the result, open your own folder and swap the Input line to your real files.
+
+## Contributing
+
+Have a creative Antigravity workflow with a real sample folder? Read [CONTRIBUTING.md](CONTRIBUTING.md) and open a pull request.
+
+## License
+
+MIT. See [LICENSE](LICENSE).

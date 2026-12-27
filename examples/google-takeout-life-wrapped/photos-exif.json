@@ -1,0 +1,44 @@
+[
+  {
+    "month": "2026-01",
+    "location": "Kyiv",
+    "category": "Winter parks and snow",
+    "count": 42,
+    "camera": "Pixel 9 Pro"
+  },
+  {
+    "month": "2026-03",
+    "location": "Lviv",
+    "category": "Architecture and cafes",
+    "count": 64,
+    "camera": "Pixel 9 Pro"
+  },
+  {
+    "month": "2026-05",
+    "location": "Lisbon and Porto",
+    "category": "Tiles, trams and ocean",
+    "count": 188,
+    "camera": "Pixel 9 Pro"
+  },
+  {
+    "month": "2026-07",
+    "location": "Carpathians",
+    "category": "Mountain trails and sunrise",
+    "count": 134,
+    "camera": "Pixel 9 Pro"
+  },
+  {
+    "month": "2026-09",
+    "location": "Krakow",
+    "category": "Street scenes and bookshops",
+    "count": 57,
+    "camera": "Pixel 9 Pro"
+  },
+  {
+    "month": "2026-11",
+    "location": "Kyiv",
+    "category": "Coffee setups and sourdough",
+    "count": 49,
+    "camera": "Pixel 9 Pro"
+  }
+]

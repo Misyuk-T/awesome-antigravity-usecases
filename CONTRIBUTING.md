@@ -1,24 +1,26 @@
-# Contributing a Use Case
+# Contributing to Awesome Antigravity Use Cases
 
-We accept practical, reproducible Google Antigravity workflows that solve real problems a plain chat window cannot handle on its own.
+We welcome practical, creative, non-boring Google Antigravity workflows that anyone can run in minutes.
 
-## Rules
+## What makes a strong recipe
 
-1. **Must use real Antigravity capabilities**, local files, terminal/CLI, browser agent, `/automation` schedules, multimodal file reading, or standalone artifacts. Plain ChatGPT-style text prompts are rejected.
-2. **Must include a synthetic sample** in `examples/<slug>/` (or point to an always-available public URL) so any reader can reproduce the workflow without uploading private data.
-3. **Include verifiable sample output**, state honestly whether the output comes from running the prompt in Antigravity or from verifying the fixture locally, plus the date, OS, and surface (`App`, `IDE`, or `CLI`). Never invent "time saved" numbers or unverified failure stories.
-4. **Follow the 6-section template** (checked automatically in CI):
-   - `## 1. Result`
-   - `## 2. You need`
-   - `## 3. Prompt`
-   - `## 4. Verify it`
-   - `## 5. Limits and safety`
-   - `## 6. Make it yours`
-5. **Stay safe**, no `--dangerously-skip-permissions`, no unattended credential/payment flows, no scraping behind logins, and always state how to undo changes.
+1. A real personal or technical problem (not generic summaries or toy hello-world demos).
+2. A self-contained sample folder in `examples/<slug>/` using synthetic data or properly licensed media (no personal PII).
+3. A standalone copy-paste prompt in `examples/<slug>/PROMPT.md` using the `Goal / Input / Output / Rules / Check` structure with paths relative to `examples/<slug>/`.
+4. A recipe page in `usecases/<category>/<slug>.md` whose `text` prompt block matches `examples/<slug>/PROMPT.md` byte for byte.
+5. Explicit safety boundaries (read-only on input files, drafts only, no automatic sending or deleting).
 
-## Quick PR checklist
+## Automated CI checks
 
-- [ ] File placed in `usecases/<category>/<slug>.md` with a searchable title
-- [ ] Synthetic input placed in `examples/<slug>/`
-- [ ] Prompt ran cleanly on the sample input
-- [ ] Added a short entry or link in `README.md`
+Every pull request runs `.github/workflows/check-links.yml`, which verifies:
+
+- Zero broken relative links or image paths in Markdown files.
+- Clean ASCII typography in Markdown (no em dashes, no middle dots, no curly quotes).
+- Exact synchronization between every `examples/<slug>/PROMPT.md` and its `usecases/*/<slug>.md` recipe.
+
+## Submitting
+
+1. Add your sample folder under `examples/<slug>/` with `README.md`, `PROMPT.md`, and sample inputs.
+2. Add your recipe page under `usecases/google-ecosystem/` or `usecases/personal-life/`.
+3. Add one row to the table and one showcase entry in `README.md`.
+4. Open a pull request.

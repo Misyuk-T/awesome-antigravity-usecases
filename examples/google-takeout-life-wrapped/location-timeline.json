@@ -1,0 +1,82 @@
+[
+  {
+    "month": "2026-01",
+    "city": "Kyiv",
+    "country": "Ukraine",
+    "place": "Holosiivskyi Park Trail",
+    "visits": 14,
+    "km_walked": 62.4,
+    "lat": 50.39,
+    "lng": 30.51
+  },
+  {
+    "month": "2026-02",
+    "city": "Kyiv",
+    "country": "Ukraine",
+    "place": "Podil Coffee Roasters",
+    "visits": 11,
+    "km_walked": 48.1,
+    "lat": 50.47,
+    "lng": 30.52
+  },
+  {
+    "month": "2026-03",
+    "city": "Lviv",
+    "country": "Ukraine",
+    "place": "Rynok Square and Stryiskyi Park",
+    "visits": 6,
+    "km_walked": 34.8,
+    "lat": 49.84,
+    "lng": 24.03
+  },
+  {
+    "month": "2026-05",
+    "city": "Lisbon",
+    "country": "Portugal",
+    "place": "Alfama, Baixa and Belem Riverfront",
+    "visits": 9,
+    "km_walked": 51.2,
+    "lat": 38.71,
+    "lng": -9.13
+  },
+  {
+    "month": "2026-05",
+    "city": "Porto",
+    "country": "Portugal",
+    "place": "Ribeira and Dom Luis I Bridge",
+    "visits": 4,
+    "km_walked": 22.6,
+    "lat": 41.14,
+    "lng": -8.61
+  },
+  {
+    "month": "2026-07",
+    "city": "Yaremche",
+    "country": "Ukraine",
+    "place": "Carpathian Ridge Loop",
+    "visits": 5,
+    "km_walked": 46.0,
+    "lat": 48.45,
+    "lng": 24.55
+  },
+  {
+    "month": "2026-09",
+    "city": "Krakow",
+    "country": "Poland",
+    "place": "Kazimierz and Vistula Boulevards",
+    "visits": 5,
+    "km_walked": 29.5,
+    "lat": 50.05,
+    "lng": 19.94
+  },
+  {
+    "month": "2026-11",
+    "city": "Kyiv",
+    "country": "Ukraine",
+    "place": "Trukhaniv Island Morning Loop",
+    "visits": 12,
+    "km_walked": 54.0,
+    "lat": 50.46,
+    "lng": 30.54
+  }
+]
